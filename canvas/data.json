@@ -1,0 +1,3067 @@
+{
+  "version": 1,
+  "projectName": "《被裁员当天，主席亲自来公司找我》",
+  "episode": "第1集",
+  "nodes": [
+    {
+      "id": "script-e01",
+      "kind": "script",
+      "typeLabel": "剧本",
+      "title": "第1集 · 开学日，她把保镖当追求者",
+      "color": "#d9a441",
+      "status": "草稿",
+      "x": 40,
+      "y": 1500,
+      "imageUrl": "",
+      "fields": [
+        {
+          "id": "f1",
+          "name": "集数/场次",
+          "value": "第1集，7场12段，目标约120秒"
+        },
+        {
+          "id": "f2",
+          "name": "梗概",
+          "value": "看似迷路的中二新生拖箱逆人流进校，目光却扫门卫亭、监控与出口；夜里笔直汇报，假志愿者照片已外传，秘密保镖与Bravo七人队揭晓，秦林溪全然不知。"
+        },
+        {
+          "id": "f3",
+          "name": "时长",
+          "value": "目标120秒；完整预览版119.5秒已生成（12段拼接、字幕烧录、-14.06 LUFS）"
+        },
+        {
+          "id": "f4",
+          "name": "状态",
+          "value": "未定版：待Santiago审片+Rodrigo盲听结论；第2集以后扩产未批准"
+        },
+        {
+          "id": "f5",
+          "name": "台词规则",
+          "value": "避免连续两三字碎句堆叠，合并成自然完整句；短句只用于停顿/包袱/频道汇报单点。"
+        },
+        {
+          "id": "f6",
+          "name": "预览版路径",
+          "value": "~/workspace/short-drama-series/skill-pipeline/第1集试拍/E01-完整版-12段.mp4"
+        }
+      ],
+      "candidates": [],
+      "approvedCandidateId": null,
+      "assetRefs": [],
+      "excludedInherited": [],
+      "approvedWithAnchors": null
+    },
+    {
+      "id": "char-wangtian",
+      "kind": "character",
+      "typeLabel": "人物图",
+      "title": "王天 · C01",
+      "color": "#4fb3a9",
+      "status": "草稿",
+      "x": 420,
+      "y": 40,
+      "imageUrl": "",
+      "fields": [
+        {
+          "id": "f7",
+          "name": "人物ID/名",
+          "value": "C01 王天"
+        },
+        {
+          "id": "f8",
+          "name": "身份",
+          "value": "男主，Bravo-1队长，秘密保镖，装中二嘴上好色绝对正直"
+        },
+        {
+          "id": "f9",
+          "name": "定妆要点",
+          "value": "19岁左右短寸头，左眉尾浅疤、双眉浓黑完整（疤不得成白斑）；E01深蓝灰工装夹克白T黑长裤；憨憨喜剧感"
+        },
+        {
+          "id": "f10",
+          "name": "一致性锚点",
+          "value": "核心8人白底锚点已由Santiago于2026-12-30确认通过；参考本节点锚点图保同一张脸/同集服装"
+        }
+      ],
+      "candidates": [],
+      "approvedCandidateId": null,
+      "assetRefs": [
+        {
+          "id": "ref-myakpf0j-9kbqu2",
+          "assetId": "asset-myakpf0j-0mqtgh",
+          "role": "人物锚点",
+          "priority": 0,
+          "assetVersion": 1
+        }
+      ],
+      "excludedInherited": [],
+      "approvedWithAnchors": null
+    },
+    {
+      "id": "char-qinlinxi",
+      "kind": "character",
+      "typeLabel": "人物图",
+      "title": "秦林溪 · C02",
+      "color": "#4fb3a9",
+      "status": "草稿",
+      "x": 420,
+      "y": 380,
+      "imageUrl": "",
+      "fields": [
+        {
+          "id": "f11",
+          "name": "人物ID/名",
+          "value": "C02 秦林溪"
+        },
+        {
+          "id": "f12",
+          "name": "身份",
+          "value": "女主，19岁，X化合物研发参与者，清冷高傲低情商"
+        },
+        {
+          "id": "f13",
+          "name": "定妆要点",
+          "value": "中分长直发清冷瘦脸；E01米白衬衫浅灰开衫抱文件夹；整体清冷无表情，前期禁止甜笑/讨好式表情"
+        },
+        {
+          "id": "f14",
+          "name": "一致性锚点",
+          "value": "核心8人白底锚点已由Santiago于2026-12-30确认通过；参考本节点锚点图保同一张脸/同集服装"
+        }
+      ],
+      "candidates": [],
+      "approvedCandidateId": null,
+      "assetRefs": [
+        {
+          "id": "ref-myakpgdu-lflmzx",
+          "assetId": "asset-myakpgdu-dh7zfh",
+          "role": "人物锚点",
+          "priority": 0,
+          "assetVersion": 1
+        }
+      ],
+      "excludedInherited": [],
+      "approvedWithAnchors": null
+    },
+    {
+      "id": "char-chenmo",
+      "kind": "character",
+      "typeLabel": "人物图",
+      "title": "陈默 · C03",
+      "color": "#4fb3a9",
+      "status": "草稿",
+      "x": 420,
+      "y": 720,
+      "imageUrl": "",
+      "fields": [
+        {
+          "id": "f15",
+          "name": "人物ID/名",
+          "value": "C03 陈默"
+        },
+        {
+          "id": "f16",
+          "name": "身份",
+          "value": "Bravo-2观察/技术，计算机系学生，寡言"
+        },
+        {
+          "id": "f17",
+          "name": "定妆要点",
+          "value": "深灰连帽卫衣、单边耳机，低头敲键盘"
+        },
+        {
+          "id": "f18",
+          "name": "一致性锚点",
+          "value": "核心8人白底锚点已确认通过；参考本节点锚点图保同一张脸"
+        }
+      ],
+      "candidates": [],
+      "approvedCandidateId": null,
+      "assetRefs": [
+        {
+          "id": "ref-myakph9s-vl04rs",
+          "assetId": "asset-myakph9s-ml8t2j",
+          "role": "人物锚点",
+          "priority": 0,
+          "assetVersion": 1
+        }
+      ],
+      "excludedInherited": [],
+      "approvedWithAnchors": null
+    },
+    {
+      "id": "char-gaoxiang",
+      "kind": "character",
+      "typeLabel": "人物图",
+      "title": "高翔 · C04",
+      "color": "#4fb3a9",
+      "status": "草稿",
+      "x": 420,
+      "y": 1060,
+      "imageUrl": "",
+      "fields": [
+        {
+          "id": "f19",
+          "name": "人物ID/名",
+          "value": "C04 高翔"
+        },
+        {
+          "id": "f20",
+          "name": "身份",
+          "value": "Bravo-3工程/外围警戒，体育生，190精壮"
+        },
+        {
+          "id": "f21",
+          "name": "定妆要点",
+          "value": "双眼皮酒窝虎牙，精壮倒三角（定妆v3，v1/v2禁用）；E01深蓝运动T恤黑训练长裤；与王天明显区分"
+        },
+        {
+          "id": "f22",
+          "name": "一致性锚点",
+          "value": "核心8人白底锚点已确认通过；参考本节点锚点图保同一张脸"
+        }
+      ],
+      "candidates": [],
+      "approvedCandidateId": null,
+      "assetRefs": [
+        {
+          "id": "ref-myakpi4b-rdykgz",
+          "assetId": "asset-myakpi4b-jfnpf9",
+          "role": "人物锚点",
+          "priority": 0,
+          "assetVersion": 1
+        }
+      ],
+      "excludedInherited": [],
+      "approvedWithAnchors": null
+    },
+    {
+      "id": "char-zhouzihang",
+      "kind": "character",
+      "typeLabel": "人物图",
+      "title": "周子航 · C05",
+      "color": "#4fb3a9",
+      "status": "草稿",
+      "x": 420,
+      "y": 1400,
+      "imageUrl": "",
+      "fields": [
+        {
+          "id": "f23",
+          "name": "人物ID/名",
+          "value": "C05 周子航"
+        },
+        {
+          "id": "f24",
+          "name": "身份",
+          "value": "Bravo-4情报/语言，外语系学生（本集未出场，E05登场）"
+        },
+        {
+          "id": "f25",
+          "name": "定妆要点",
+          "value": "形象以锚点图为准"
+        },
+        {
+          "id": "f26",
+          "name": "一致性锚点",
+          "value": "核心8人白底锚点已确认通过；参考本节点锚点图保同一张脸"
+        }
+      ],
+      "candidates": [],
+      "approvedCandidateId": null,
+      "assetRefs": [
+        {
+          "id": "ref-myakpiyj-axa8d5",
+          "assetId": "asset-myakpiyj-67mf6z",
+          "role": "人物锚点",
+          "priority": 0,
+          "assetVersion": 1
+        }
+      ],
+      "excludedInherited": [],
+      "approvedWithAnchors": null
+    },
+    {
+      "id": "char-wutong",
+      "kind": "character",
+      "typeLabel": "人物图",
+      "title": "吴桐 · C06",
+      "color": "#4fb3a9",
+      "status": "草稿",
+      "x": 420,
+      "y": 1740,
+      "imageUrl": "",
+      "fields": [
+        {
+          "id": "f27",
+          "name": "人物ID/名",
+          "value": "C06 吴桐"
+        },
+        {
+          "id": "f28",
+          "name": "身份",
+          "value": "Bravo-5医疗/通信，医学院学生（本集未出场，E05登场）"
+        },
+        {
+          "id": "f29",
+          "name": "定妆要点",
+          "value": "形象以锚点图为准"
+        },
+        {
+          "id": "f30",
+          "name": "一致性锚点",
+          "value": "核心8人白底锚点已确认通过；参考本节点锚点图保同一张脸"
+        }
+      ],
+      "candidates": [],
+      "approvedCandidateId": null,
+      "assetRefs": [
+        {
+          "id": "ref-myakpjub-g3use1",
+          "assetId": "asset-myakpjub-s8jl61",
+          "role": "人物锚点",
+          "priority": 0,
+          "assetVersion": 1
+        }
+      ],
+      "excludedInherited": [],
+      "approvedWithAnchors": null
+    },
+    {
+      "id": "char-luxiao",
+      "kind": "character",
+      "typeLabel": "人物图",
+      "title": "陆骁 · C07",
+      "color": "#4fb3a9",
+      "status": "草稿",
+      "x": 420,
+      "y": 2080,
+      "imageUrl": "",
+      "fields": [
+        {
+          "id": "f31",
+          "name": "人物ID/名",
+          "value": "C07 陆骁"
+        },
+        {
+          "id": "f32",
+          "name": "身份",
+          "value": "Bravo-6突击/格斗，武术社学生（E01仅频道声，E08露脸）"
+        },
+        {
+          "id": "f33",
+          "name": "定妆要点",
+          "value": "武术社深蓝训练服、白色护手带"
+        },
+        {
+          "id": "f34",
+          "name": "一致性锚点",
+          "value": "核心8人白底锚点已确认通过；参考本节点锚点图保同一张脸"
+        }
+      ],
+      "candidates": [],
+      "approvedCandidateId": null,
+      "assetRefs": [
+        {
+          "id": "ref-myakpkot-29htks",
+          "assetId": "asset-myakpkot-nt2wt9",
+          "role": "人物锚点",
+          "priority": 0,
+          "assetVersion": 1
+        }
+      ],
+      "excludedInherited": [],
+      "approvedWithAnchors": null
+    },
+    {
+      "id": "char-yeqinghe",
+      "kind": "character",
+      "typeLabel": "人物图",
+      "title": "叶青禾 · C08",
+      "color": "#4fb3a9",
+      "status": "草稿",
+      "x": 420,
+      "y": 2420,
+      "imageUrl": "",
+      "fields": [
+        {
+          "id": "f35",
+          "name": "人物ID/名",
+          "value": "C08 叶青禾"
+        },
+        {
+          "id": "f36",
+          "name": "身份",
+          "value": "Bravo-7渗透/心理，心理学系学生（E01仅频道声，E12露脸）"
+        },
+        {
+          "id": "f37",
+          "name": "定妆要点",
+          "value": "低马尾、米色针织开衫、左手腕青色手绳"
+        },
+        {
+          "id": "f38",
+          "name": "一致性锚点",
+          "value": "核心8人白底锚点已确认通过；参考本节点锚点图保同一张脸"
+        }
+      ],
+      "candidates": [],
+      "approvedCandidateId": null,
+      "assetRefs": [
+        {
+          "id": "ref-myakpmbg-8zruub",
+          "assetId": "asset-myakpmbg-kdxuxl",
+          "role": "人物锚点",
+          "priority": 0,
+          "assetVersion": 1
+        }
+      ],
+      "excludedInherited": [],
+      "approvedWithAnchors": null
+    },
+    {
+      "id": "char-gumingxuan",
+      "kind": "character",
+      "typeLabel": "人物图",
+      "title": "顾明轩 · C13",
+      "color": "#4fb3a9",
+      "status": "待QC",
+      "x": 420,
+      "y": 2760,
+      "imageUrl": "",
+      "fields": [
+        {
+          "id": "f39",
+          "name": "人物ID/名",
+          "value": "C13 顾明轩"
+        },
+        {
+          "id": "f40",
+          "name": "身份",
+          "value": "校园追求者，喜剧阻力，不写成反派"
+        },
+        {
+          "id": "f41",
+          "name": "定妆要点",
+          "value": "浅色休闲西装；锚点用无道具版C13-sheet-noprop.png，不用抱花版"
+        },
+        {
+          "id": "f42",
+          "name": "一致性锚点",
+          "value": "以本节点人物图为一致性参考，同集服装写死，逐段QC"
+        }
+      ],
+      "candidates": [],
+      "approvedCandidateId": null,
+      "assetRefs": [
+        {
+          "id": "ref-myakpnoz-s62ect",
+          "assetId": "asset-myakpnoz-c7ojn0",
+          "role": "人物锚点",
+          "priority": 0,
+          "assetVersion": 1
+        }
+      ],
+      "excludedInherited": [],
+      "approvedWithAnchors": null
+    },
+    {
+      "id": "char-tangxiaoman",
+      "kind": "character",
+      "typeLabel": "人物图",
+      "title": "唐小满 · C14",
+      "color": "#4fb3a9",
+      "status": "待QC",
+      "x": 420,
+      "y": 3100,
+      "imageUrl": "",
+      "fields": [
+        {
+          "id": "f43",
+          "name": "人物ID/名",
+          "value": "C14 唐小满"
+        },
+        {
+          "id": "f44",
+          "name": "身份",
+          "value": "秦林溪室友，活泼快嘴，喜剧解说位"
+        },
+        {
+          "id": "f45",
+          "name": "定妆要点",
+          "value": "浅黄卫衣、高马尾"
+        },
+        {
+          "id": "f46",
+          "name": "一致性锚点",
+          "value": "以本节点人物图为一致性参考，同集服装写死，逐段QC"
+        }
+      ],
+      "candidates": [],
+      "approvedCandidateId": null,
+      "assetRefs": [
+        {
+          "id": "ref-myakpoxc-m7hrii",
+          "assetId": "asset-myakpoxc-2lmpgx",
+          "role": "人物锚点",
+          "priority": 0,
+          "assetVersion": 1
+        }
+      ],
+      "excludedInherited": [],
+      "approvedWithAnchors": null
+    },
+    {
+      "id": "char-c18",
+      "kind": "character",
+      "typeLabel": "人物图",
+      "title": "灰隼行动员 · C18",
+      "color": "#4fb3a9",
+      "status": "待QC",
+      "x": 420,
+      "y": 3440,
+      "imageUrl": "",
+      "fields": [
+        {
+          "id": "f47",
+          "name": "人物ID/名",
+          "value": "C18 灰隼行动员"
+        },
+        {
+          "id": "f48",
+          "name": "身份",
+          "value": "功能性客串，假志愿者偷拍执行者"
+        },
+        {
+          "id": "f49",
+          "name": "定妆要点",
+          "value": "鸭舌帽+志愿者胸牌；E01无台词、不给清晰正脸（侧影）"
+        },
+        {
+          "id": "f50",
+          "name": "一致性锚点",
+          "value": "以本节点人物图为一致性参考，不给清晰正脸"
+        }
+      ],
+      "candidates": [],
+      "approvedCandidateId": null,
+      "assetRefs": [
+        {
+          "id": "ref-myakppuc-f9nde1",
+          "assetId": "asset-myakppuc-r8dq24",
+          "role": "人物锚点",
+          "priority": 0,
+          "assetVersion": 1
+        }
+      ],
+      "excludedInherited": [],
+      "approvedWithAnchors": null
+    },
+    {
+      "id": "voice-wangtian",
+      "kind": "voice",
+      "typeLabel": "音色",
+      "title": "王天 · 音色",
+      "color": "#9a7bc8",
+      "status": "待QC",
+      "x": 800,
+      "y": 40,
+      "imageUrl": "",
+      "fields": [
+        {
+          "id": "f51",
+          "name": "人物",
+          "value": "王天（C01）"
+        },
+        {
+          "id": "f52",
+          "name": "声线描述",
+          "value": "憨憨喜剧音+中二宣言腔，参考W4 id00942（140Hz）合成年轻版，生产未锁定、盲听批准后锁定；警戒/汇报时同一声线压低收紧"
+        },
+        {
+          "id": "f53",
+          "name": "voicePrompt",
+          "value": "19-year-old male, warm goofy comic voice, mid-low pitch around 140Hz reference synthesized younger and brighter. Daily mode: earnest chuunibyou declaration delivery. Alert/report mode: same voice drops lower, clipped short sentences. Standard Mandarin."
+        },
+        {
+          "id": "f54",
+          "name": "试听说明",
+          "value": "配音独立生成；先盲听纯音频，再看带字幕版。参考仅作方向/QC基准，正式配音原创合成。"
+        }
+      ],
+      "candidates": [],
+      "approvedCandidateId": null,
+      "assetRefs": [],
+      "excludedInherited": [],
+      "approvedWithAnchors": null
+    },
+    {
+      "id": "voice-qinlinxi",
+      "kind": "voice",
+      "typeLabel": "音色",
+      "title": "秦林溪 · 音色",
+      "color": "#9a7bc8",
+      "status": "待QC",
+      "x": 800,
+      "y": 380,
+      "imageUrl": "",
+      "fields": [
+        {
+          "id": "f55",
+          "name": "人物",
+          "value": "秦林溪（C02）"
+        },
+        {
+          "id": "f56",
+          "name": "声线描述",
+          "value": "清冷高傲女声，F1 id00850（205Hz）定版参考，语调起伏小、语速稳、咬字精确"
+        },
+        {
+          "id": "f57",
+          "name": "voicePrompt",
+          "value": "19-year-old female, cool aloof elegant voice, mid-high pitch around 205Hz reference, clear bright timbre with a cold edge. Flat intonation, steady pace, precise articulation. No coquetry. Standard Mandarin."
+        },
+        {
+          "id": "f58",
+          "name": "试听说明",
+          "value": "配音独立生成；先盲听纯音频核对清冷感与年龄感。"
+        }
+      ],
+      "candidates": [],
+      "approvedCandidateId": null,
+      "assetRefs": [],
+      "excludedInherited": [],
+      "approvedWithAnchors": null
+    },
+    {
+      "id": "voice-chenmo",
+      "kind": "voice",
+      "typeLabel": "音色",
+      "title": "陈默 · 音色",
+      "color": "#9a7bc8",
+      "status": "待QC",
+      "x": 800,
+      "y": 720,
+      "imageUrl": "",
+      "fields": [
+        {
+          "id": "f59",
+          "name": "人物",
+          "value": "陈默（C03）"
+        },
+        {
+          "id": "f60",
+          "name": "声线描述",
+          "value": "低沉平稳、惜字如金，句长极短"
+        },
+        {
+          "id": "f61",
+          "name": "voicePrompt",
+          "value": "19-year-old male, low calm flat voice, few words, short clipped sentences, minimal emotion. Standard Mandarin."
+        }
+      ],
+      "candidates": [],
+      "approvedCandidateId": null,
+      "assetRefs": [],
+      "excludedInherited": [],
+      "approvedWithAnchors": null
+    },
+    {
+      "id": "voice-gaoxiang",
+      "kind": "voice",
+      "typeLabel": "音色",
+      "title": "高翔 · 音色",
+      "color": "#9a7bc8",
+      "status": "待QC",
+      "x": 800,
+      "y": 1060,
+      "imageUrl": "",
+      "fields": [
+        {
+          "id": "f62",
+          "name": "人物",
+          "value": "高翔（C04）"
+        },
+        {
+          "id": "f63",
+          "name": "声线描述",
+          "value": "阳光大嗓门，洪亮憨厚，笑声先到"
+        },
+        {
+          "id": "f64",
+          "name": "voicePrompt",
+          "value": "19-year-old male, big sunny loud voice, hearty and straightforward, fast pace, emotion fully audible. Standard Mandarin."
+        }
+      ],
+      "candidates": [],
+      "approvedCandidateId": null,
+      "assetRefs": [],
+      "excludedInherited": [],
+      "approvedWithAnchors": null
+    },
+    {
+      "id": "voice-gumingxuan",
+      "kind": "voice",
+      "typeLabel": "音色",
+      "title": "顾明轩 · 音色",
+      "color": "#9a7bc8",
+      "status": "待QC",
+      "x": 800,
+      "y": 1400,
+      "imageUrl": "",
+      "fields": [
+        {
+          "id": "f65",
+          "name": "人物",
+          "value": "顾明轩（C13）"
+        },
+        {
+          "id": "f66",
+          "name": "声线描述",
+          "value": "清朗自信带播音腔，吃瘪时破音"
+        },
+        {
+          "id": "f67",
+          "name": "voicePrompt",
+          "value": "20-year-old male, clear confident voice with a broadcast-announcer polish, grand when confessing, cracking when deflated. Standard Mandarin."
+        }
+      ],
+      "candidates": [],
+      "approvedCandidateId": null,
+      "assetRefs": [],
+      "excludedInherited": [],
+      "approvedWithAnchors": null
+    },
+    {
+      "id": "voice-tangxiaoman",
+      "kind": "voice",
+      "typeLabel": "音色",
+      "title": "唐小满 · 音色",
+      "color": "#9a7bc8",
+      "status": "待QC",
+      "x": 800,
+      "y": 1740,
+      "imageUrl": "",
+      "fields": [
+        {
+          "id": "f68",
+          "name": "人物",
+          "value": "唐小满（C14）"
+        },
+        {
+          "id": "f69",
+          "name": "声线描述",
+          "value": "甜亮活泼，语速快，语气词丰富"
+        },
+        {
+          "id": "f70",
+          "name": "voicePrompt",
+          "value": "19-year-old female, sweet bright lively voice, fast pace, gossipy excitement, rich modal particles. Standard Mandarin."
+        }
+      ],
+      "candidates": [],
+      "approvedCandidateId": null,
+      "assetRefs": [],
+      "excludedInherited": [],
+      "approvedWithAnchors": null
+    },
+    {
+      "id": "voice-luxiao",
+      "kind": "voice",
+      "typeLabel": "音色",
+      "title": "陆骁 · 音色",
+      "color": "#9a7bc8",
+      "status": "待QC",
+      "x": 800,
+      "y": 2080,
+      "imageUrl": "",
+      "fields": [
+        {
+          "id": "f71",
+          "name": "人物",
+          "value": "陆骁（C07）"
+        },
+        {
+          "id": "f72",
+          "name": "声线描述",
+          "value": "明亮少年音，中气足；与王天区分：陆骁是亮，王天是憨"
+        },
+        {
+          "id": "f73",
+          "name": "voicePrompt",
+          "value": "20-year-old male, bright youthful voice, strong breath support, crisp and direct. Standard Mandarin."
+        }
+      ],
+      "candidates": [],
+      "approvedCandidateId": null,
+      "assetRefs": [],
+      "excludedInherited": [],
+      "approvedWithAnchors": null
+    },
+    {
+      "id": "voice-yeqinghe",
+      "kind": "voice",
+      "typeLabel": "音色",
+      "title": "叶青禾 · 音色",
+      "color": "#9a7bc8",
+      "status": "待QC",
+      "x": 800,
+      "y": 2420,
+      "imageUrl": "",
+      "fields": [
+        {
+          "id": "f74",
+          "name": "人物",
+          "value": "叶青禾（C08）"
+        },
+        {
+          "id": "f75",
+          "name": "声线描述",
+          "value": "温和柔和，语速偏慢；与秦林溪区分：叶青禾是暖，秦林溪是冷"
+        },
+        {
+          "id": "f76",
+          "name": "voicePrompt",
+          "value": "19-year-old female, warm gentle voice, slower pace, calm and perceptive, dry teasing undertone. Standard Mandarin."
+        }
+      ],
+      "candidates": [],
+      "approvedCandidateId": null,
+      "assetRefs": [],
+      "excludedInherited": [],
+      "approvedWithAnchors": null
+    },
+    {
+      "id": "voice-shenweiguo",
+      "kind": "voice",
+      "typeLabel": "音色",
+      "title": "沈卫国 · 音色",
+      "color": "#9a7bc8",
+      "status": "待QC",
+      "x": 800,
+      "y": 2760,
+      "imageUrl": "",
+      "fields": [
+        {
+          "id": "f77",
+          "name": "人物",
+          "value": "沈卫国（C09，王天领导，E01仅频道声不露正脸）"
+        },
+        {
+          "id": "f78",
+          "name": "声线描述",
+          "value": "浑厚沉稳，语速慢，威严不靠喊"
+        },
+        {
+          "id": "f79",
+          "name": "voicePrompt",
+          "value": "Man around 50, deep steady authoritative voice, slow pace, low volume with weight. Standard Mandarin."
+        }
+      ],
+      "candidates": [],
+      "approvedCandidateId": null,
+      "assetRefs": [],
+      "excludedInherited": [],
+      "approvedWithAnchors": null
+    },
+    {
+      "id": "scene-s01",
+      "kind": "scene",
+      "typeLabel": "场景图",
+      "title": "校门口 · S01",
+      "color": "#7cb35a",
+      "status": "待QC",
+      "x": 1180,
+      "y": 40,
+      "imageUrl": "",
+      "fields": [
+        {
+          "id": "f80",
+          "name": "场景ID/名",
+          "value": "S01 校门口"
+        },
+        {
+          "id": "f81",
+          "name": "时间/光线",
+          "value": "清晨自然光（同集写死）"
+        },
+        {
+          "id": "f82",
+          "name": "提示词",
+          "value": "真人实拍电影质感，真实校园环境；参考本节点场景图保同一场景"
+        }
+      ],
+      "candidates": [],
+      "approvedCandidateId": null,
+      "assetRefs": [
+        {
+          "id": "ref-myakpqpo-q36ri4",
+          "assetId": "asset-myakpqpo-h725w4",
+          "role": "场景",
+          "priority": 0,
+          "assetVersion": 1
+        }
+      ],
+      "excludedInherited": [],
+      "approvedWithAnchors": null
+    },
+    {
+      "id": "scene-s02",
+      "kind": "scene",
+      "typeLabel": "场景图",
+      "title": "实验楼前 · S02",
+      "color": "#7cb35a",
+      "status": "待QC",
+      "x": 1180,
+      "y": 380,
+      "imageUrl": "",
+      "fields": [
+        {
+          "id": "f83",
+          "name": "场景ID/名",
+          "value": "S02 实验楼前"
+        },
+        {
+          "id": "f84",
+          "name": "时间/光线",
+          "value": "上午自然光 / 傍晚前自然光（E01-10）"
+        },
+        {
+          "id": "f85",
+          "name": "提示词",
+          "value": "真人实拍电影质感，真实校园环境；参考本节点场景图保同一场景"
+        }
+      ],
+      "candidates": [],
+      "approvedCandidateId": null,
+      "assetRefs": [
+        {
+          "id": "ref-myakprma-mh8f8i",
+          "assetId": "asset-myakprma-5h1fss",
+          "role": "场景",
+          "priority": 0,
+          "assetVersion": 1
+        }
+      ],
+      "excludedInherited": [],
+      "approvedWithAnchors": null
+    },
+    {
+      "id": "scene-s03",
+      "kind": "scene",
+      "typeLabel": "场景图",
+      "title": "迎新广场 · S03",
+      "color": "#7cb35a",
+      "status": "待QC",
+      "x": 1180,
+      "y": 720,
+      "imageUrl": "",
+      "fields": [
+        {
+          "id": "f86",
+          "name": "场景ID/名",
+          "value": "S03 迎新广场"
+        },
+        {
+          "id": "f87",
+          "name": "时间/光线",
+          "value": "上午自然光"
+        },
+        {
+          "id": "f88",
+          "name": "提示词",
+          "value": "真人实拍电影质感，真实校园环境；参考本节点场景图保同一场景"
+        }
+      ],
+      "candidates": [],
+      "approvedCandidateId": null,
+      "assetRefs": [
+        {
+          "id": "ref-myakpt1h-dzh84v",
+          "assetId": "asset-myakpt1h-xx95tz",
+          "role": "场景",
+          "priority": 0,
+          "assetVersion": 1
+        }
+      ],
+      "excludedInherited": [],
+      "approvedWithAnchors": null
+    },
+    {
+      "id": "scene-s04",
+      "kind": "scene",
+      "typeLabel": "场景图",
+      "title": "实验楼侧门 · S04",
+      "color": "#7cb35a",
+      "status": "待QC",
+      "x": 1180,
+      "y": 1060,
+      "imageUrl": "",
+      "fields": [
+        {
+          "id": "f89",
+          "name": "场景ID/名",
+          "value": "S04 实验楼侧门"
+        },
+        {
+          "id": "f90",
+          "name": "时间/光线",
+          "value": "上午自然光"
+        },
+        {
+          "id": "f91",
+          "name": "提示词",
+          "value": "真人实拍电影质感，真实校园环境；参考本节点场景图保同一场景"
+        }
+      ],
+      "candidates": [],
+      "approvedCandidateId": null,
+      "assetRefs": [
+        {
+          "id": "ref-myakpug5-0fniwi",
+          "assetId": "asset-myakpug5-mbzf54",
+          "role": "场景",
+          "priority": 0,
+          "assetVersion": 1
+        }
+      ],
+      "excludedInherited": [],
+      "approvedWithAnchors": null
+    },
+    {
+      "id": "scene-s05",
+      "kind": "scene",
+      "typeLabel": "场景图",
+      "title": "实验楼走廊 · S05",
+      "color": "#7cb35a",
+      "status": "待QC",
+      "x": 1180,
+      "y": 1400,
+      "imageUrl": "",
+      "fields": [
+        {
+          "id": "f92",
+          "name": "场景ID/名",
+          "value": "S05 实验楼走廊"
+        },
+        {
+          "id": "f93",
+          "name": "时间/光线",
+          "value": "走廊窗侧自然光"
+        },
+        {
+          "id": "f94",
+          "name": "提示词",
+          "value": "真人实拍电影质感，真实校园环境；参考本节点场景图保同一场景"
+        }
+      ],
+      "candidates": [],
+      "approvedCandidateId": null,
+      "assetRefs": [
+        {
+          "id": "ref-myakpvqp-h6qhqm",
+          "assetId": "asset-myakpvqp-ldgon1",
+          "role": "场景",
+          "priority": 0,
+          "assetVersion": 1
+        }
+      ],
+      "excludedInherited": [],
+      "approvedWithAnchors": null
+    },
+    {
+      "id": "scene-s06",
+      "kind": "scene",
+      "typeLabel": "场景图",
+      "title": "宿舍楼梯间 · S06",
+      "color": "#7cb35a",
+      "status": "待QC",
+      "x": 1180,
+      "y": 1740,
+      "imageUrl": "",
+      "fields": [
+        {
+          "id": "f95",
+          "name": "场景ID/名",
+          "value": "S06 宿舍楼梯间"
+        },
+        {
+          "id": "f96",
+          "name": "时间/光线",
+          "value": "夜路灯单一主光，面部半明半暗"
+        },
+        {
+          "id": "f97",
+          "name": "提示词",
+          "value": "真人实拍电影质感，真实校园环境；参考本节点场景图保同一场景"
+        }
+      ],
+      "candidates": [],
+      "approvedCandidateId": null,
+      "assetRefs": [
+        {
+          "id": "ref-myakpx0b-w2a4qo",
+          "assetId": "asset-myakpx0b-u113ow",
+          "role": "场景",
+          "priority": 0,
+          "assetVersion": 1
+        }
+      ],
+      "excludedInherited": [],
+      "approvedWithAnchors": null
+    },
+    {
+      "id": "key-01",
+      "kind": "keyframe",
+      "typeLabel": "关键帧",
+      "title": "E01-01 · 校门口",
+      "color": "#c95d7a",
+      "status": "待QC",
+      "x": 1560,
+      "y": 40,
+      "imageUrl": "",
+      "fields": [
+        {
+          "id": "f98",
+          "name": "镜号",
+          "value": "E01-01"
+        },
+        {
+          "id": "f99",
+          "name": "场景",
+          "value": "S01 校门口"
+        },
+        {
+          "id": "f100",
+          "name": "出场人物",
+          "value": "王天(C01)"
+        },
+        {
+          "id": "f101",
+          "name": "道具",
+          "value": "行李箱(P01)、手机(P02)"
+        },
+        {
+          "id": "f102",
+          "name": "时长（秒）",
+          "value": "9"
+        },
+        {
+          "id": "f103",
+          "name": "画面描述",
+          "value": "中景，清晨校门口，王天拖行李箱逆新生人流往里走，一手举手机看地图，目光扫过门卫亭、监控与两侧出口；地图拿反还自信，停步倒过来点点头。真人实拍电影质感。"
+        },
+        {
+          "id": "f104",
+          "name": "视线目标",
+          "value": "手机与两侧出口之间快速切换；手机屏幕；校门方向。禁止无理由看镜头。"
+        },
+        {
+          "id": "f105",
+          "name": "首尾帧衔接",
+          "value": "本集首段；尾帧接E01-02首帧"
+        },
+        {
+          "id": "f106",
+          "name": "状态说明",
+          "value": "该段视频已生成入119.5秒预览版；画布候选未审，待审片通过后才可作视频参考。"
+        },
+        {
+          "id": "f107",
+          "name": "QC检查",
+          "value": "道具不挡脸；头部不裁切；视线匹配；王天双眉浓黑、眉尾疤不成白斑；秦林溪冷脸无甜笑。"
+        }
+      ],
+      "candidates": [],
+      "approvedCandidateId": null,
+      "assetRefs": [
+        {
+          "id": "ref-myakqa95-c477pg",
+          "assetId": "asset-myakpy29-6twzk8",
+          "role": "道具",
+          "priority": 0,
+          "assetVersion": 1
+        },
+        {
+          "id": "ref-myakqbf6-n74xv3",
+          "assetId": "asset-myakpyxo-ke11tn",
+          "role": "道具",
+          "priority": 1,
+          "assetVersion": 1
+        }
+      ],
+      "excludedInherited": [],
+      "approvedWithAnchors": null
+    },
+    {
+      "id": "key-02",
+      "kind": "keyframe",
+      "typeLabel": "关键帧",
+      "title": "E01-02 · 实验楼前",
+      "color": "#c95d7a",
+      "status": "待QC",
+      "x": 1560,
+      "y": 380,
+      "imageUrl": "",
+      "fields": [
+        {
+          "id": "f108",
+          "name": "镜号",
+          "value": "E01-02"
+        },
+        {
+          "id": "f109",
+          "name": "场景",
+          "value": "S02 实验楼前"
+        },
+        {
+          "id": "f110",
+          "name": "出场人物",
+          "value": "秦林溪(C02)、顾明轩(C13)、唐小满(C14)"
+        },
+        {
+          "id": "f111",
+          "name": "道具",
+          "value": "红玫瑰花束(P03)、文件夹(P04)"
+        },
+        {
+          "id": "f112",
+          "name": "时长（秒）",
+          "value": "10"
+        },
+        {
+          "id": "f113",
+          "name": "画面描述",
+          "value": "中景，秦林溪抱文件夹快步往楼里走，顾明轩捧大束红玫瑰横插拦路，唐小满张臂想挡被花束逼退；秦停步面无表情看花不伸手，短句拒绝。真人实拍电影质感。"
+        },
+        {
+          "id": "f114",
+          "name": "视线目标",
+          "value": "花束；对方的脸；捧花男生方向。"
+        },
+        {
+          "id": "f115",
+          "name": "首尾帧衔接",
+          "value": "首帧接E01-01尾帧；尾帧接E01-03首帧"
+        },
+        {
+          "id": "f116",
+          "name": "状态说明",
+          "value": "该段视频已生成入预览版；画布候选未审。"
+        },
+        {
+          "id": "f117",
+          "name": "QC检查",
+          "value": "道具不挡脸；头部不裁切；秦林溪冷脸无甜笑；围堵者贴近秦林溪。"
+        }
+      ],
+      "candidates": [],
+      "approvedCandidateId": null,
+      "assetRefs": [
+        {
+          "id": "ref-myakqclw-taiwas",
+          "assetId": "asset-myakpzt2-m8foio",
+          "role": "道具",
+          "priority": 0,
+          "assetVersion": 1
+        },
+        {
+          "id": "ref-myakqe2y-p71i1i",
+          "assetId": "asset-myakq0wr-lp59ub",
+          "role": "道具",
+          "priority": 1,
+          "assetVersion": 1
+        }
+      ],
+      "excludedInherited": [],
+      "approvedWithAnchors": null
+    },
+    {
+      "id": "key-03",
+      "kind": "keyframe",
+      "typeLabel": "关键帧",
+      "title": "E01-03 · 实验楼前",
+      "color": "#c95d7a",
+      "status": "待QC",
+      "x": 1560,
+      "y": 720,
+      "imageUrl": "",
+      "fields": [
+        {
+          "id": "f118",
+          "name": "镜号",
+          "value": "E01-03"
+        },
+        {
+          "id": "f119",
+          "name": "场景",
+          "value": "S02 实验楼前"
+        },
+        {
+          "id": "f120",
+          "name": "出场人物",
+          "value": "王天(C01)、顾明轩(C13)、秦林溪(C02)"
+        },
+        {
+          "id": "f121",
+          "name": "道具",
+          "value": "行李箱(P01)、手机(P02)、红玫瑰(P03)、迎新立牌(P05)"
+        },
+        {
+          "id": "f122",
+          "name": "时长（秒）",
+          "value": "10"
+        },
+        {
+          "id": "f123",
+          "name": "画面描述",
+          "value": "王天拖箱低头看手机从顾、秦中间穿过碰顾的鞋；迎新立牌向秦倒下，王头都不回空手扶正，隔安全距离真诚夸人。真人实拍电影质感。"
+        },
+        {
+          "id": "f124",
+          "name": "视线目标",
+          "value": "手机屏幕；扶立牌的手；对方的脸。"
+        },
+        {
+          "id": "f125",
+          "name": "首尾帧衔接",
+          "value": "首帧接E01-02尾帧；尾帧接E01-04首帧"
+        },
+        {
+          "id": "f126",
+          "name": "状态说明",
+          "value": "该段视频已生成入预览版；画布候选未审。"
+        },
+        {
+          "id": "f127",
+          "name": "QC检查",
+          "value": "立牌倾倒到扶正过程可辨；道具不挡脸；秦冷脸。"
+        }
+      ],
+      "candidates": [],
+      "approvedCandidateId": null,
+      "assetRefs": [
+        {
+          "id": "ref-myakqevd-62slrk",
+          "assetId": "asset-myakpy29-6twzk8",
+          "role": "道具",
+          "priority": 0,
+          "assetVersion": 1
+        },
+        {
+          "id": "ref-myakqg20-fj4752",
+          "assetId": "asset-myakpyxo-ke11tn",
+          "role": "道具",
+          "priority": 1,
+          "assetVersion": 1
+        },
+        {
+          "id": "ref-myakqhae-hn65ef",
+          "assetId": "asset-myakpzt2-m8foio",
+          "role": "道具",
+          "priority": 2,
+          "assetVersion": 1
+        },
+        {
+          "id": "ref-myakqi0t-rqa2li",
+          "assetId": "asset-myakq2kf-r42qkz",
+          "role": "道具",
+          "priority": 3,
+          "assetVersion": 1
+        }
+      ],
+      "excludedInherited": [],
+      "approvedWithAnchors": null
+    },
+    {
+      "id": "key-04",
+      "kind": "keyframe",
+      "typeLabel": "关键帧",
+      "title": "E01-04 · 实验楼前",
+      "color": "#c95d7a",
+      "status": "待QC",
+      "x": 1560,
+      "y": 1060,
+      "imageUrl": "",
+      "fields": [
+        {
+          "id": "f128",
+          "name": "镜号",
+          "value": "E01-04"
+        },
+        {
+          "id": "f129",
+          "name": "场景",
+          "value": "S02 实验楼前"
+        },
+        {
+          "id": "f130",
+          "name": "出场人物",
+          "value": "秦林溪(C02)、王天(C01)、唐小满(C14)"
+        },
+        {
+          "id": "f131",
+          "name": "道具",
+          "value": "文件夹(P04)、行李箱(P01)、手机(P02)"
+        },
+        {
+          "id": "f132",
+          "name": "时长（秒）",
+          "value": "11"
+        },
+        {
+          "id": "f133",
+          "name": "画面描述",
+          "value": "秦盯王目光从脸移到扶牌的手又回来，王后退半步装傻；秦像陈述结论反问，王中二嘴炮；秦一句切断转身进楼，唐小跑跟上摆手。"
+        },
+        {
+          "id": "f134",
+          "name": "视线目标",
+          "value": "对方的脸与手；对方的脸；实验楼入口。"
+        },
+        {
+          "id": "f135",
+          "name": "首尾帧衔接",
+          "value": "首帧接E01-03尾帧；尾帧接E01-05首帧"
+        },
+        {
+          "id": "f136",
+          "name": "状态说明",
+          "value": "该段视频已生成入预览版；画布候选未审。"
+        },
+        {
+          "id": "f137",
+          "name": "QC检查",
+          "value": "视线互锁；手机低持不挡脸；秦冷脸。"
+        }
+      ],
+      "candidates": [],
+      "approvedCandidateId": null,
+      "assetRefs": [
+        {
+          "id": "ref-myakqitt-1v68f1",
+          "assetId": "asset-myakq0wr-lp59ub",
+          "role": "道具",
+          "priority": 0,
+          "assetVersion": 1
+        },
+        {
+          "id": "ref-myakqjnc-behjia",
+          "assetId": "asset-myakpy29-6twzk8",
+          "role": "道具",
+          "priority": 1,
+          "assetVersion": 1
+        },
+        {
+          "id": "ref-myakqkge-ig3n73",
+          "assetId": "asset-myakpyxo-ke11tn",
+          "role": "道具",
+          "priority": 2,
+          "assetVersion": 1
+        }
+      ],
+      "excludedInherited": [],
+      "approvedWithAnchors": null
+    },
+    {
+      "id": "key-05",
+      "kind": "keyframe",
+      "typeLabel": "关键帧",
+      "title": "E01-05 · 实验楼前",
+      "color": "#c95d7a",
+      "status": "待QC",
+      "x": 1560,
+      "y": 1400,
+      "imageUrl": "",
+      "fields": [
+        {
+          "id": "f138",
+          "name": "镜号",
+          "value": "E01-05"
+        },
+        {
+          "id": "f139",
+          "name": "场景",
+          "value": "S02 实验楼前"
+        },
+        {
+          "id": "f140",
+          "name": "出场人物",
+          "value": "顾明轩(C13)、王天(C01)"
+        },
+        {
+          "id": "f141",
+          "name": "道具",
+          "value": "红玫瑰(P03)、行李箱(P01)"
+        },
+        {
+          "id": "f142",
+          "name": "时长（秒）",
+          "value": "9.5"
+        },
+        {
+          "id": "f143",
+          "name": "画面描述",
+          "value": "顾抱歪了的玫瑰追上质问；王立正中二自报家门又让出通道双手摊开，拖箱绕开往迎新广场走，顾僵在原地。"
+        },
+        {
+          "id": "f144",
+          "name": "视线目标",
+          "value": "对方的脸；迎新广场方向。"
+        },
+        {
+          "id": "f145",
+          "name": "首尾帧衔接",
+          "value": "首帧接E01-04尾帧；尾帧接E01-06首帧"
+        },
+        {
+          "id": "f146",
+          "name": "状态说明",
+          "value": "该段视频已生成入预览版；画布候选未审。"
+        },
+        {
+          "id": "f147",
+          "name": "QC检查",
+          "value": "道具不挡脸；头部不裁切；站位清晰。"
+        }
+      ],
+      "candidates": [],
+      "approvedCandidateId": null,
+      "assetRefs": [
+        {
+          "id": "ref-myakql6z-ra6efv",
+          "assetId": "asset-myakpzt2-m8foio",
+          "role": "道具",
+          "priority": 0,
+          "assetVersion": 1
+        },
+        {
+          "id": "ref-myakqmem-fo2k1e",
+          "assetId": "asset-myakpy29-6twzk8",
+          "role": "道具",
+          "priority": 1,
+          "assetVersion": 1
+        }
+      ],
+      "excludedInherited": [],
+      "approvedWithAnchors": null
+    },
+    {
+      "id": "key-06",
+      "kind": "keyframe",
+      "typeLabel": "关键帧",
+      "title": "E01-06 · 迎新广场",
+      "color": "#c95d7a",
+      "status": "待QC",
+      "x": 1560,
+      "y": 1740,
+      "imageUrl": "",
+      "fields": [
+        {
+          "id": "f148",
+          "name": "镜号",
+          "value": "E01-06"
+        },
+        {
+          "id": "f149",
+          "name": "场景",
+          "value": "S03 迎新广场"
+        },
+        {
+          "id": "f150",
+          "name": "出场人物",
+          "value": "陈默(C03)、王天(C01)"
+        },
+        {
+          "id": "f151",
+          "name": "道具",
+          "value": "签到电脑(P11)、校园卡(P06)、行李箱(P01)"
+        },
+        {
+          "id": "f152",
+          "name": "时长（秒）",
+          "value": "9.5"
+        },
+        {
+          "id": "f153",
+          "name": "画面描述",
+          "value": "陈默戴单边耳机低头修签到电脑，头也不抬把校园卡推到桌边，王顺手拿起道谢；陈继续敲键盘低声汇报。"
+        },
+        {
+          "id": "f154",
+          "name": "视线目标",
+          "value": "键盘与校园卡；键盘；对方的脸；电脑屏幕。"
+        },
+        {
+          "id": "f155",
+          "name": "首尾帧衔接",
+          "value": "首帧接E01-05尾帧；尾帧接E01-07首帧"
+        },
+        {
+          "id": "f156",
+          "name": "状态说明",
+          "value": "该段视频已生成入预览版；画布候选未审。"
+        },
+        {
+          "id": "f157",
+          "name": "QC检查",
+          "value": "卡低持纯空白不挡脸；陈默低头打字；眉毛浓黑无白斑。"
+        }
+      ],
+      "candidates": [],
+      "approvedCandidateId": null,
+      "assetRefs": [
+        {
+          "id": "ref-myakqneo-uwpo76",
+          "assetId": "asset-myakq91e-fg7xse",
+          "role": "道具",
+          "priority": 0,
+          "assetVersion": 1
+        },
+        {
+          "id": "ref-myakqo75-1gwfob",
+          "assetId": "asset-myakq3fo-ftrgva",
+          "role": "道具",
+          "priority": 1,
+          "assetVersion": 1
+        },
+        {
+          "id": "ref-myakqoxr-nmdsr3",
+          "assetId": "asset-myakpy29-6twzk8",
+          "role": "道具",
+          "priority": 2,
+          "assetVersion": 1
+        }
+      ],
+      "excludedInherited": [],
+      "approvedWithAnchors": null
+    },
+    {
+      "id": "key-07",
+      "kind": "keyframe",
+      "typeLabel": "关键帧",
+      "title": "E01-07 · 迎新广场",
+      "color": "#c95d7a",
+      "status": "待QC",
+      "x": 1560,
+      "y": 2080,
+      "imageUrl": "",
+      "fields": [
+        {
+          "id": "f158",
+          "name": "镜号",
+          "value": "E01-07"
+        },
+        {
+          "id": "f159",
+          "name": "场景",
+          "value": "S03 迎新广场"
+        },
+        {
+          "id": "f160",
+          "name": "出场人物",
+          "value": "高翔(C04)、王天(C01)"
+        },
+        {
+          "id": "f161",
+          "name": "道具",
+          "value": "迎新物资箱(P07)、迎新展架(P08)、行李箱(P01)"
+        },
+        {
+          "id": "f162",
+          "name": "时长（秒）",
+          "value": "9.5"
+        },
+        {
+          "id": "f163",
+          "name": "画面描述",
+          "value": "高翔单手拎物资箱扛肩、扶正展架；咧嘴差点喊队长硬生生改口竖拇指；王回中二敬礼拖箱走。"
+        },
+        {
+          "id": "f164",
+          "name": "视线目标",
+          "value": "经过的王天；对方的脸；前方通道。"
+        },
+        {
+          "id": "f165",
+          "name": "首尾帧衔接",
+          "value": "首帧接E01-06尾帧；尾帧接E01-08首帧"
+        },
+        {
+          "id": "f166",
+          "name": "状态说明",
+          "value": "该段视频已生成入预览版；画布候选未审。"
+        },
+        {
+          "id": "f167",
+          "name": "QC检查",
+          "value": "高翔与王天区分度；道具不挡脸。"
+        }
+      ],
+      "candidates": [],
+      "approvedCandidateId": null,
+      "assetRefs": [
+        {
+          "id": "ref-myakqpmo-uzcw60",
+          "assetId": "asset-myakq4xr-bwytrq",
+          "role": "道具",
+          "priority": 0,
+          "assetVersion": 1
+        },
+        {
+          "id": "ref-myakqqli-ubzhhz",
+          "assetId": "asset-myakq66q-niw3f9",
+          "role": "道具",
+          "priority": 1,
+          "assetVersion": 1
+        },
+        {
+          "id": "ref-myakqrb1-ykjlk4",
+          "assetId": "asset-myakpy29-6twzk8",
+          "role": "道具",
+          "priority": 2,
+          "assetVersion": 1
+        }
+      ],
+      "excludedInherited": [],
+      "approvedWithAnchors": null
+    },
+    {
+      "id": "key-08",
+      "kind": "keyframe",
+      "typeLabel": "关键帧",
+      "title": "E01-08 · 实验楼侧门",
+      "color": "#c95d7a",
+      "status": "待QC",
+      "x": 1560,
+      "y": 2420,
+      "imageUrl": "",
+      "fields": [
+        {
+          "id": "f168",
+          "name": "镜号",
+          "value": "E01-08"
+        },
+        {
+          "id": "f169",
+          "name": "场景",
+          "value": "S04 实验楼侧门"
+        },
+        {
+          "id": "f170",
+          "name": "出场人物",
+          "value": "灰隼行动员(C18)、秦林溪(C02)、王天(C01)"
+        },
+        {
+          "id": "f171",
+          "name": "道具",
+          "value": "志愿者胸牌(P09)、手机(P02)、迎新立牌(P05)、文件夹(P04)、行李箱(P01)"
+        },
+        {
+          "id": "f172",
+          "name": "时长（秒）",
+          "value": "10.5"
+        },
+        {
+          "id": "f173",
+          "name": "画面描述",
+          "value": "灰隼在立牌后举手机连拍门禁与秦背影反光一闪；王挡住拍摄角度挪立牌半米，秦出来质问，王装傻让通道，灰隼收手机混入人群。"
+        },
+        {
+          "id": "f174",
+          "name": "视线目标",
+          "value": "手机镜头反光；对方的脸。"
+        },
+        {
+          "id": "f175",
+          "name": "首尾帧衔接",
+          "value": "首帧接E01-07尾帧；尾帧接E01-09首帧"
+        },
+        {
+          "id": "f176",
+          "name": "状态说明",
+          "value": "该段视频已生成入预览版；画布候选未审。"
+        },
+        {
+          "id": "f177",
+          "name": "QC检查",
+          "value": "灰隼不给清晰正脸；秦冷脸；道具不挡脸。"
+        }
+      ],
+      "candidates": [],
+      "approvedCandidateId": null,
+      "assetRefs": [
+        {
+          "id": "ref-myakqs2v-obhnvs",
+          "assetId": "asset-myakq7aj-9yi84y",
+          "role": "道具",
+          "priority": 0,
+          "assetVersion": 1
+        },
+        {
+          "id": "ref-myakqt9r-lb82xb",
+          "assetId": "asset-myakpyxo-ke11tn",
+          "role": "道具",
+          "priority": 1,
+          "assetVersion": 1
+        },
+        {
+          "id": "ref-myakqui5-7cy2ts",
+          "assetId": "asset-myakq2kf-r42qkz",
+          "role": "道具",
+          "priority": 2,
+          "assetVersion": 1
+        },
+        {
+          "id": "ref-myakqvsp-dsqa1w",
+          "assetId": "asset-myakq0wr-lp59ub",
+          "role": "道具",
+          "priority": 3,
+          "assetVersion": 1
+        },
+        {
+          "id": "ref-myakqwz3-xsym75",
+          "assetId": "asset-myakpy29-6twzk8",
+          "role": "道具",
+          "priority": 4,
+          "assetVersion": 1
+        }
+      ],
+      "excludedInherited": [],
+      "approvedWithAnchors": null
+    },
+    {
+      "id": "key-09",
+      "kind": "keyframe",
+      "typeLabel": "关键帧",
+      "title": "E01-09 · 实验楼走廊",
+      "color": "#c95d7a",
+      "status": "待QC",
+      "x": 1560,
+      "y": 2760,
+      "imageUrl": "",
+      "fields": [
+        {
+          "id": "f178",
+          "name": "镜号",
+          "value": "E01-09"
+        },
+        {
+          "id": "f179",
+          "name": "场景",
+          "value": "S05 实验楼走廊"
+        },
+        {
+          "id": "f180",
+          "name": "出场人物",
+          "value": "唐小满(C14)、秦林溪(C02)"
+        },
+        {
+          "id": "f181",
+          "name": "道具",
+          "value": "文件夹(P04)"
+        },
+        {
+          "id": "f182",
+          "name": "时长（秒）",
+          "value": "10"
+        },
+        {
+          "id": "f183",
+          "name": "画面描述",
+          "value": "唐小跑跟上掰手指计数越说越兴奋；秦抱文件夹目视前方像报实验数据逐条下结论，唐被噎住吐舌跟上。"
+        },
+        {
+          "id": "f184",
+          "name": "视线目标",
+          "value": "前方走廊。"
+        },
+        {
+          "id": "f185",
+          "name": "首尾帧衔接",
+          "value": "首帧接E01-08尾帧；尾帧接E01-10首帧"
+        },
+        {
+          "id": "f186",
+          "name": "状态说明",
+          "value": "该段视频已生成入预览版；画布候选未审。"
+        },
+        {
+          "id": "f187",
+          "name": "QC检查",
+          "value": "秦全程冷脸抱文件夹无甜笑；头部不裁切。"
+        }
+      ],
+      "candidates": [],
+      "approvedCandidateId": null,
+      "assetRefs": [
+        {
+          "id": "ref-myakqy8k-psuf6z",
+          "assetId": "asset-myakq0wr-lp59ub",
+          "role": "道具",
+          "priority": 0,
+          "assetVersion": 1
+        }
+      ],
+      "excludedInherited": [],
+      "approvedWithAnchors": null
+    },
+    {
+      "id": "key-10",
+      "kind": "keyframe",
+      "typeLabel": "关键帧",
+      "title": "E01-10 · 实验楼前",
+      "color": "#c95d7a",
+      "status": "待QC",
+      "x": 1560,
+      "y": 3100,
+      "imageUrl": "",
+      "fields": [
+        {
+          "id": "f188",
+          "name": "镜号",
+          "value": "E01-10"
+        },
+        {
+          "id": "f189",
+          "name": "场景",
+          "value": "S02 实验楼前（傍晚前）"
+        },
+        {
+          "id": "f190",
+          "name": "出场人物",
+          "value": "王天(C01)、秦林溪(C02)"
+        },
+        {
+          "id": "f191",
+          "name": "道具",
+          "value": "手机(P02)、行李箱(P01)、黑色运动手表(P10)"
+        },
+        {
+          "id": "f192",
+          "name": "时长（秒）",
+          "value": "10"
+        },
+        {
+          "id": "f193",
+          "name": "画面描述",
+          "value": "傍晚前王站台阶下看地图挠头往反方向走，玻璃门内秦背影停顿不回头；王回头扫二楼窗口与监控死角，按手表压低声音汇报。"
+        },
+        {
+          "id": "f194",
+          "name": "视线目标",
+          "value": "手机地图；前方道路；二楼窗口与监控探头。"
+        },
+        {
+          "id": "f195",
+          "name": "首尾帧衔接",
+          "value": "首帧接E01-09尾帧；尾帧接E01-11首帧"
+        },
+        {
+          "id": "f196",
+          "name": "状态说明",
+          "value": "该段视频已生成入预览版；画布候选未审。"
+        },
+        {
+          "id": "f197",
+          "name": "QC检查",
+          "value": "道具不挡脸；视线匹配；眉毛浓黑。"
+        }
+      ],
+      "candidates": [],
+      "approvedCandidateId": null,
+      "assetRefs": [
+        {
+          "id": "ref-myakqzhg-fjf7kf",
+          "assetId": "asset-myakpyxo-ke11tn",
+          "role": "道具",
+          "priority": 0,
+          "assetVersion": 1
+        },
+        {
+          "id": "ref-myakr0co-bz2e69",
+          "assetId": "asset-myakpy29-6twzk8",
+          "role": "道具",
+          "priority": 1,
+          "assetVersion": 1
+        },
+        {
+          "id": "ref-myakr1df-nxhvgw",
+          "assetId": "asset-myakq862-tj1fqm",
+          "role": "道具",
+          "priority": 2,
+          "assetVersion": 1
+        }
+      ],
+      "excludedInherited": [],
+      "approvedWithAnchors": null
+    },
+    {
+      "id": "key-11",
+      "kind": "keyframe",
+      "typeLabel": "关键帧",
+      "title": "E01-11 · 宿舍楼梯间",
+      "color": "#c95d7a",
+      "status": "待QC",
+      "x": 1560,
+      "y": 3440,
+      "imageUrl": "",
+      "fields": [
+        {
+          "id": "f198",
+          "name": "镜号",
+          "value": "E01-11"
+        },
+        {
+          "id": "f199",
+          "name": "场景",
+          "value": "S06 宿舍楼梯间"
+        },
+        {
+          "id": "f200",
+          "name": "出场人物",
+          "value": "王天(C01)；频道声：沈卫国(C09)、陈默(C03)、陆骁(C07)、叶青禾(C08)"
+        },
+        {
+          "id": "f201",
+          "name": "道具",
+          "value": "黑色运动手表(P10)"
+        },
+        {
+          "id": "f202",
+          "name": "时长（秒）",
+          "value": "11"
+        },
+        {
+          "id": "f203",
+          "name": "画面描述",
+          "value": "夜楼梯间，王中二表演收起站姿笔直，按手表表盘微光望窗外实验楼低声汇报，听频道声目光一凝。"
+        },
+        {
+          "id": "f204",
+          "name": "视线目标",
+          "value": "窗外实验楼。"
+        },
+        {
+          "id": "f205",
+          "name": "首尾帧衔接",
+          "value": "首帧接E01-10尾帧；尾帧接E01-12首帧"
+        },
+        {
+          "id": "f206",
+          "name": "状态说明",
+          "value": "该段视频已生成入预览版；画布候选未审。频道声人物不出镜。"
+        },
+        {
+          "id": "f207",
+          "name": "QC检查",
+          "value": "频道声时王天闭嘴听；夜路灯半明半暗；头部不裁切。"
+        }
+      ],
+      "candidates": [],
+      "approvedCandidateId": null,
+      "assetRefs": [
+        {
+          "id": "ref-myakr249-p5lxhg",
+          "assetId": "asset-myakq862-tj1fqm",
+          "role": "道具",
+          "priority": 0,
+          "assetVersion": 1
+        }
+      ],
+      "excludedInherited": [],
+      "approvedWithAnchors": null
+    },
+    {
+      "id": "key-12",
+      "kind": "keyframe",
+      "typeLabel": "关键帧",
+      "title": "E01-12 · 宿舍楼梯间",
+      "color": "#c95d7a",
+      "status": "待QC",
+      "x": 1560,
+      "y": 3780,
+      "imageUrl": "",
+      "fields": [
+        {
+          "id": "f208",
+          "name": "镜号",
+          "value": "E01-12"
+        },
+        {
+          "id": "f209",
+          "name": "场景",
+          "value": "S06 宿舍楼梯间"
+        },
+        {
+          "id": "f210",
+          "name": "出场人物",
+          "value": "王天(C01)；频道声：沈卫国(C09)、陈默(C03)、陆骁(C07)、叶青禾(C08)"
+        },
+        {
+          "id": "f211",
+          "name": "道具",
+          "value": "黑色运动手表(P10)"
+        },
+        {
+          "id": "f212",
+          "name": "时长（秒）",
+          "value": "10"
+        },
+        {
+          "id": "f213",
+          "name": "画面描述",
+          "value": "对面楼顶反光一闪，王目光一凝贴墙避开窗口；听频道调侃沉默，表盘光熄灭脸半明半暗盯窗外不动，结尾钩子。"
+        },
+        {
+          "id": "f214",
+          "name": "视线目标",
+          "value": "对面楼顶反光；窗外实验楼。"
+        },
+        {
+          "id": "f215",
+          "name": "首尾帧衔接",
+          "value": "首帧接E01-11尾帧；本集末段结尾钩子"
+        },
+        {
+          "id": "f216",
+          "name": "状态说明",
+          "value": "该段视频已生成入预览版；画布候选未审。频道声人物不出镜。"
+        },
+        {
+          "id": "f217",
+          "name": "QC检查",
+          "value": "夜路灯半明半暗；视线锁定窗外；头部不裁切。"
+        }
+      ],
+      "candidates": [],
+      "approvedCandidateId": null,
+      "assetRefs": [
+        {
+          "id": "ref-myakr30k-y92qn8",
+          "assetId": "asset-myakq862-tj1fqm",
+          "role": "道具",
+          "priority": 0,
+          "assetVersion": 1
+        }
+      ],
+      "excludedInherited": [],
+      "approvedWithAnchors": null
+    },
+    {
+      "id": "video-e01",
+      "kind": "video",
+      "typeLabel": "视频生成",
+      "title": "E01 · 视频生成",
+      "color": "#5a7bc8",
+      "status": "草稿",
+      "x": 1940,
+      "y": 1900,
+      "imageUrl": "",
+      "fields": [
+        {
+          "id": "f218",
+          "name": "集数",
+          "value": "第1集，12段拼接，约120秒"
+        },
+        {
+          "id": "f219",
+          "name": "现有预览版",
+          "value": "~/workspace/short-drama-series/skill-pipeline/第1集试拍/E01-完整版-12段.mp4（119.5秒、字幕烧录、-14.06 LUFS）"
+        },
+        {
+          "id": "f220",
+          "name": "质量门状态",
+          "value": "画布内12张关键帧候选未审（0/12通过），未全部通过前不得用未通过预览图生成视频；现有预览版待Santiago审片+Rodrigo盲听，未定版"
+        },
+        {
+          "id": "f221",
+          "name": "生成规格",
+          "value": "每段8–12秒、10–14段拼接；尾帧接首帧；配音独立生成；逐段QC不过只重生成该段"
+        }
+      ],
+      "candidates": [],
+      "approvedCandidateId": null,
+      "assetRefs": [],
+      "excludedInherited": [],
+      "approvedWithAnchors": null
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1",
+      "from": "script-e01",
+      "to": "char-wangtian"
+    },
+    {
+      "id": "e2",
+      "from": "script-e01",
+      "to": "char-qinlinxi"
+    },
+    {
+      "id": "e3",
+      "from": "script-e01",
+      "to": "char-chenmo"
+    },
+    {
+      "id": "e4",
+      "from": "script-e01",
+      "to": "char-gaoxiang"
+    },
+    {
+      "id": "e5",
+      "from": "script-e01",
+      "to": "char-zhouzihang"
+    },
+    {
+      "id": "e6",
+      "from": "script-e01",
+      "to": "char-wutong"
+    },
+    {
+      "id": "e7",
+      "from": "script-e01",
+      "to": "char-luxiao"
+    },
+    {
+      "id": "e8",
+      "from": "script-e01",
+      "to": "char-yeqinghe"
+    },
+    {
+      "id": "e9",
+      "from": "script-e01",
+      "to": "char-gumingxuan"
+    },
+    {
+      "id": "e10",
+      "from": "script-e01",
+      "to": "char-tangxiaoman"
+    },
+    {
+      "id": "e11",
+      "from": "script-e01",
+      "to": "char-c18"
+    },
+    {
+      "id": "e12",
+      "from": "script-e01",
+      "to": "voice-wangtian"
+    },
+    {
+      "id": "e13",
+      "from": "script-e01",
+      "to": "voice-qinlinxi"
+    },
+    {
+      "id": "e14",
+      "from": "script-e01",
+      "to": "voice-chenmo"
+    },
+    {
+      "id": "e15",
+      "from": "script-e01",
+      "to": "voice-gaoxiang"
+    },
+    {
+      "id": "e16",
+      "from": "script-e01",
+      "to": "voice-gumingxuan"
+    },
+    {
+      "id": "e17",
+      "from": "script-e01",
+      "to": "voice-tangxiaoman"
+    },
+    {
+      "id": "e18",
+      "from": "script-e01",
+      "to": "voice-luxiao"
+    },
+    {
+      "id": "e19",
+      "from": "script-e01",
+      "to": "voice-yeqinghe"
+    },
+    {
+      "id": "e20",
+      "from": "script-e01",
+      "to": "voice-shenweiguo"
+    },
+    {
+      "id": "e21",
+      "from": "script-e01",
+      "to": "scene-s01"
+    },
+    {
+      "id": "e22",
+      "from": "script-e01",
+      "to": "scene-s02"
+    },
+    {
+      "id": "e23",
+      "from": "script-e01",
+      "to": "scene-s03"
+    },
+    {
+      "id": "e24",
+      "from": "script-e01",
+      "to": "scene-s04"
+    },
+    {
+      "id": "e25",
+      "from": "script-e01",
+      "to": "scene-s05"
+    },
+    {
+      "id": "e26",
+      "from": "script-e01",
+      "to": "scene-s06"
+    },
+    {
+      "id": "e27",
+      "from": "char-wangtian",
+      "to": "key-01"
+    },
+    {
+      "id": "e28",
+      "from": "scene-s01",
+      "to": "key-01"
+    },
+    {
+      "id": "e29",
+      "from": "voice-wangtian",
+      "to": "key-01"
+    },
+    {
+      "id": "e30",
+      "from": "char-qinlinxi",
+      "to": "key-02"
+    },
+    {
+      "id": "e31",
+      "from": "char-gumingxuan",
+      "to": "key-02"
+    },
+    {
+      "id": "e32",
+      "from": "char-tangxiaoman",
+      "to": "key-02"
+    },
+    {
+      "id": "e33",
+      "from": "scene-s02",
+      "to": "key-02"
+    },
+    {
+      "id": "e34",
+      "from": "voice-qinlinxi",
+      "to": "key-02"
+    },
+    {
+      "id": "e35",
+      "from": "voice-gumingxuan",
+      "to": "key-02"
+    },
+    {
+      "id": "e36",
+      "from": "voice-tangxiaoman",
+      "to": "key-02"
+    },
+    {
+      "id": "e37",
+      "from": "char-wangtian",
+      "to": "key-03"
+    },
+    {
+      "id": "e38",
+      "from": "char-gumingxuan",
+      "to": "key-03"
+    },
+    {
+      "id": "e39",
+      "from": "char-qinlinxi",
+      "to": "key-03"
+    },
+    {
+      "id": "e40",
+      "from": "scene-s02",
+      "to": "key-03"
+    },
+    {
+      "id": "e41",
+      "from": "voice-wangtian",
+      "to": "key-03"
+    },
+    {
+      "id": "e42",
+      "from": "voice-qinlinxi",
+      "to": "key-03"
+    },
+    {
+      "id": "e43",
+      "from": "voice-gumingxuan",
+      "to": "key-03"
+    },
+    {
+      "id": "e44",
+      "from": "char-qinlinxi",
+      "to": "key-04"
+    },
+    {
+      "id": "e45",
+      "from": "char-wangtian",
+      "to": "key-04"
+    },
+    {
+      "id": "e46",
+      "from": "char-tangxiaoman",
+      "to": "key-04"
+    },
+    {
+      "id": "e47",
+      "from": "scene-s02",
+      "to": "key-04"
+    },
+    {
+      "id": "e48",
+      "from": "voice-qinlinxi",
+      "to": "key-04"
+    },
+    {
+      "id": "e49",
+      "from": "voice-wangtian",
+      "to": "key-04"
+    },
+    {
+      "id": "e50",
+      "from": "voice-tangxiaoman",
+      "to": "key-04"
+    },
+    {
+      "id": "e51",
+      "from": "char-gumingxuan",
+      "to": "key-05"
+    },
+    {
+      "id": "e52",
+      "from": "char-wangtian",
+      "to": "key-05"
+    },
+    {
+      "id": "e53",
+      "from": "scene-s02",
+      "to": "key-05"
+    },
+    {
+      "id": "e54",
+      "from": "voice-gumingxuan",
+      "to": "key-05"
+    },
+    {
+      "id": "e55",
+      "from": "voice-wangtian",
+      "to": "key-05"
+    },
+    {
+      "id": "e56",
+      "from": "char-chenmo",
+      "to": "key-06"
+    },
+    {
+      "id": "e57",
+      "from": "char-wangtian",
+      "to": "key-06"
+    },
+    {
+      "id": "e58",
+      "from": "scene-s03",
+      "to": "key-06"
+    },
+    {
+      "id": "e59",
+      "from": "voice-chenmo",
+      "to": "key-06"
+    },
+    {
+      "id": "e60",
+      "from": "voice-wangtian",
+      "to": "key-06"
+    },
+    {
+      "id": "e61",
+      "from": "char-gaoxiang",
+      "to": "key-07"
+    },
+    {
+      "id": "e62",
+      "from": "char-wangtian",
+      "to": "key-07"
+    },
+    {
+      "id": "e63",
+      "from": "scene-s03",
+      "to": "key-07"
+    },
+    {
+      "id": "e64",
+      "from": "voice-gaoxiang",
+      "to": "key-07"
+    },
+    {
+      "id": "e65",
+      "from": "voice-wangtian",
+      "to": "key-07"
+    },
+    {
+      "id": "e66",
+      "from": "char-c18",
+      "to": "key-08"
+    },
+    {
+      "id": "e67",
+      "from": "char-qinlinxi",
+      "to": "key-08"
+    },
+    {
+      "id": "e68",
+      "from": "char-wangtian",
+      "to": "key-08"
+    },
+    {
+      "id": "e69",
+      "from": "scene-s04",
+      "to": "key-08"
+    },
+    {
+      "id": "e70",
+      "from": "voice-wangtian",
+      "to": "key-08"
+    },
+    {
+      "id": "e71",
+      "from": "voice-qinlinxi",
+      "to": "key-08"
+    },
+    {
+      "id": "e72",
+      "from": "char-tangxiaoman",
+      "to": "key-09"
+    },
+    {
+      "id": "e73",
+      "from": "char-qinlinxi",
+      "to": "key-09"
+    },
+    {
+      "id": "e74",
+      "from": "scene-s05",
+      "to": "key-09"
+    },
+    {
+      "id": "e75",
+      "from": "voice-tangxiaoman",
+      "to": "key-09"
+    },
+    {
+      "id": "e76",
+      "from": "voice-qinlinxi",
+      "to": "key-09"
+    },
+    {
+      "id": "e77",
+      "from": "char-wangtian",
+      "to": "key-10"
+    },
+    {
+      "id": "e78",
+      "from": "char-qinlinxi",
+      "to": "key-10"
+    },
+    {
+      "id": "e79",
+      "from": "scene-s02",
+      "to": "key-10"
+    },
+    {
+      "id": "e80",
+      "from": "voice-wangtian",
+      "to": "key-10"
+    },
+    {
+      "id": "e81",
+      "from": "char-wangtian",
+      "to": "key-11"
+    },
+    {
+      "id": "e82",
+      "from": "scene-s06",
+      "to": "key-11"
+    },
+    {
+      "id": "e83",
+      "from": "voice-wangtian",
+      "to": "key-11"
+    },
+    {
+      "id": "e84",
+      "from": "voice-shenweiguo",
+      "to": "key-11"
+    },
+    {
+      "id": "e85",
+      "from": "voice-chenmo",
+      "to": "key-11"
+    },
+    {
+      "id": "e86",
+      "from": "voice-luxiao",
+      "to": "key-11"
+    },
+    {
+      "id": "e87",
+      "from": "voice-yeqinghe",
+      "to": "key-11"
+    },
+    {
+      "id": "e88",
+      "from": "char-wangtian",
+      "to": "key-12"
+    },
+    {
+      "id": "e89",
+      "from": "scene-s06",
+      "to": "key-12"
+    },
+    {
+      "id": "e90",
+      "from": "voice-wangtian",
+      "to": "key-12"
+    },
+    {
+      "id": "e91",
+      "from": "voice-shenweiguo",
+      "to": "key-12"
+    },
+    {
+      "id": "e92",
+      "from": "voice-chenmo",
+      "to": "key-12"
+    },
+    {
+      "id": "e93",
+      "from": "voice-luxiao",
+      "to": "key-12"
+    },
+    {
+      "id": "e94",
+      "from": "voice-yeqinghe",
+      "to": "key-12"
+    },
+    {
+      "id": "e95",
+      "from": "key-01",
+      "to": "video-e01"
+    },
+    {
+      "id": "e96",
+      "from": "key-02",
+      "to": "video-e01"
+    },
+    {
+      "id": "e97",
+      "from": "key-03",
+      "to": "video-e01"
+    },
+    {
+      "id": "e98",
+      "from": "key-04",
+      "to": "video-e01"
+    },
+    {
+      "id": "e99",
+      "from": "key-05",
+      "to": "video-e01"
+    },
+    {
+      "id": "e100",
+      "from": "key-06",
+      "to": "video-e01"
+    },
+    {
+      "id": "e101",
+      "from": "key-07",
+      "to": "video-e01"
+    },
+    {
+      "id": "e102",
+      "from": "key-08",
+      "to": "video-e01"
+    },
+    {
+      "id": "e103",
+      "from": "key-09",
+      "to": "video-e01"
+    },
+    {
+      "id": "e104",
+      "from": "key-10",
+      "to": "video-e01"
+    },
+    {
+      "id": "e105",
+      "from": "key-11",
+      "to": "video-e01"
+    },
+    {
+      "id": "e106",
+      "from": "key-12",
+      "to": "video-e01"
+    }
+  ],
+  "templates": [],
+  "promptTemplate": "【{{promptTitle}}】 {{projectName}} {{episode}} · {{nodeTitle}}{{#style}}\n画风定版：真人实拍电影质感，像用电影机拍摄出来的一样，真人实拍，不是动画/CG感。单集约2分钟，每段8–12秒、10–14段拼接；一致性靠同一定妆参考图、同集服装/光线/场景写死、尾帧接首帧、配音独立生成、逐段QC不过只重生成该段。{{/style}}\n\n■ 本节点（{{nodeType}}）{{#ownFields}}\n{{ownFields}}{{/ownFields}}{{#ownApproved}}\n- 已通过候选（{{ownApprovedVersion}}，生成时以此版为准）：{{ownApprovedUrl}}{{/ownApproved}}{{#characters}}\n\n■ 人物锚点（上游人物图）{{#items}}\n【{{title}}】{{#fields}}\n{{fields}}{{/fields}}{{#approved}}\n- 已通过候选（{{approvedVersion}}，生成时参考此版）：{{approvedUrl}}{{/approved}}{{#needsApprovedNote}}\n- （尚无已通过候选，未通过的预览图不得作为生成参考）{{/needsApprovedNote}}{{/items}}{{/characters}}{{#scenes}}\n\n■ 场景（上游场景图）{{#items}}\n【{{title}}】{{#fields}}\n{{fields}}{{/fields}}{{#approved}}\n- 已通过候选（{{approvedVersion}}，生成时参考此版）：{{approvedUrl}}{{/approved}}{{#needsApprovedNote}}\n- （尚无已通过候选，未通过的预览图不得作为生成参考）{{/needsApprovedNote}}{{/items}}{{/scenes}}{{#voices}}\n\n■ 音色（上游音色）{{#items}}\n【{{title}}】{{#fields}}\n{{fields}}{{/fields}}{{#approved}}\n- 已通过候选（{{approvedVersion}}，生成时参考此版）：{{approvedUrl}}{{/approved}}{{#needsApprovedNote}}\n- （尚无已通过候选，未通过的预览图不得作为生成参考）{{/needsApprovedNote}}{{/items}}{{/voices}}{{#scripts}}\n\n■ 剧本（上游剧本）{{#items}}\n【{{title}}】{{#fields}}\n{{fields}}{{/fields}}{{#approved}}\n- 已通过候选（{{approvedVersion}}，生成时参考此版）：{{approvedUrl}}{{/approved}}{{#needsApprovedNote}}\n- （尚无已通过候选，未通过的预览图不得作为生成参考）{{/needsApprovedNote}}{{/items}}{{/scripts}}{{#keyframes}}\n\n■ 关键帧（上游）{{#items}}\n【{{title}}】{{#fields}}\n{{fields}}{{/fields}}{{#approved}}\n- 已通过候选（{{approvedVersion}}，生成时参考此版）：{{approvedUrl}}{{/approved}}{{#needsApprovedNote}}\n- （尚无已通过候选，未通过的预览图不得作为生成参考）{{/needsApprovedNote}}{{/items}}{{/keyframes}}{{#others}}\n\n■ 其他上游节点{{#items}}\n【{{type}} · {{title}}】{{#fields}}\n{{fields}}{{/fields}}{{/items}}{{/others}}{{#video}}\n\n■ 参考清单（质量门 {{gatePassed}}/{{gateTotal}} 已通过，只引用已通过版）{{#gatePassedList}}\n- {{type}}「{{title}}」{{#hasCandidate}}{{version}}：{{url}}{{/hasCandidate}}{{#noCandidate}}：已通过（无候选文件）{{/noCandidate}}{{/gatePassedList}}{{#gateMissingList}}\n- ✗ 未通过：「{{title}}」——未全部通过前不得生成视频，不得拿未通过预览图作参考。{{/gateMissingList}}{{#gateNoUpstream}}\n- （尚未连线任何前期节点，先把关键帧等连到本节点）{{/gateNoUpstream}}{{/video}}\n\n■ 硬规则{{#gazeRules}}\n- 逐切写死视线目标并做视线匹配：对秦林溪说话锁定她的眼睛，禁止无理由直视/越过对方看镜头。\n- 道具（手机等）不挡脸，头部不裁切；开头交代站位，表白围堵者须贴近秦林溪。\n- 王天双眉浓黑完整，眉尾浅疤不得成白斑。{{/gazeRules}}{{#qinLinxiRule}}\n- 秦林溪前期清冷冷脸、无表情，禁止甜笑/讨好式表情；只有后期感受到王天真实意图后才对他露出微笑。{{/qinLinxiRule}}{{#dialogueRule}}\n- 台词避免连续两三字碎句堆叠，合并成自然完整句，带口语呼吸与人物语气；短句只用于有意的停顿/包袱/频道汇报等单点。{{/dialogueRule}}{{#voiceRule}}\n- 配音独立生成；先盲听纯音频核对声线，再看带字幕版核画面衔接。{{/voiceRule}}",
+  "assets": [
+    {
+      "id": "asset-myakpf0j-0mqtgh",
+      "name": "C01 王天 人物锚点",
+      "type": "character",
+      "url": "../assets/images/sheets/C01-sheet.png",
+      "blobKey": "assets/myakpey3-sk8jn8",
+      "version": 1,
+      "isAnchor": true,
+      "history": [],
+      "createdAt": "2026-12-30T20:14:09.475Z",
+      "updatedAt": "2026-12-30T20:14:09.475Z"
+    },
+    {
+      "id": "asset-myakpgdu-dh7zfh",
+      "name": "C02 秦林溪 人物锚点",
+      "type": "character",
+      "url": "../assets/images/sheets/C02-sheet.png",
+      "blobKey": "assets/myakpgda-61ubzd",
+      "version": 1,
+      "isAnchor": true,
+      "history": [],
+      "createdAt": "2026-12-30T20:14:11.250Z",
+      "updatedAt": "2026-12-30T20:14:11.250Z"
+    },
+    {
+      "id": "asset-myakph9s-ml8t2j",
+      "name": "C03 陈默 人物锚点",
+      "type": "character",
+      "url": "../assets/images/sheets/C03-sheet.png",
+      "blobKey": "assets/myakph8w-bbhidp",
+      "version": 1,
+      "isAnchor": true,
+      "history": [],
+      "createdAt": "2026-12-30T20:14:12.400Z",
+      "updatedAt": "2026-12-30T20:14:12.400Z"
+    },
+    {
+      "id": "asset-myakpi4b-jfnpf9",
+      "name": "C04 高翔 人物锚点",
+      "type": "character",
+      "url": "../assets/images/sheets/C04-sheet.png",
+      "blobKey": "assets/myakpi3h-3xr5i8",
+      "version": 1,
+      "isAnchor": true,
+      "history": [],
+      "createdAt": "2026-12-30T20:14:13.499Z",
+      "updatedAt": "2026-12-30T20:14:13.499Z"
+    },
+    {
+      "id": "asset-myakpiyj-67mf6z",
+      "name": "C05 周子航 人物锚点",
+      "type": "character",
+      "url": "../assets/images/sheets/C05-sheet.png",
+      "blobKey": "assets/myakpixn-nxque1",
+      "version": 1,
+      "isAnchor": true,
+      "history": [],
+      "createdAt": "2026-12-30T20:14:14.587Z",
+      "updatedAt": "2026-12-30T20:14:14.587Z"
+    },
+    {
+      "id": "asset-myakpjub-s8jl61",
+      "name": "C06 吴桐 人物锚点",
+      "type": "character",
+      "url": "../assets/images/sheets/C06-sheet.png",
+      "blobKey": "assets/myakpjtg-sgccmt",
+      "version": 1,
+      "isAnchor": true,
+      "history": [],
+      "createdAt": "2026-12-30T20:14:15.731Z",
+      "updatedAt": "2026-12-30T20:14:15.731Z"
+    },
+    {
+      "id": "asset-myakpkot-nt2wt9",
+      "name": "C07 陆骁 人物锚点",
+      "type": "character",
+      "url": "../assets/images/sheets/C07-sheet.png",
+      "blobKey": "assets/myakpknz-e0xqgu",
+      "version": 1,
+      "isAnchor": true,
+      "history": [],
+      "createdAt": "2026-12-30T20:14:16.829Z",
+      "updatedAt": "2026-12-30T20:14:16.829Z"
+    },
+    {
+      "id": "asset-myakpmbg-kdxuxl",
+      "name": "C08 叶青禾 人物锚点",
+      "type": "character",
+      "url": "../assets/images/sheets/C08-sheet.png",
+      "blobKey": "assets/myakpmb0-k41ozi",
+      "version": 1,
+      "isAnchor": true,
+      "history": [],
+      "createdAt": "2026-12-30T20:14:18.940Z",
+      "updatedAt": "2026-12-30T20:14:18.940Z"
+    },
+    {
+      "id": "asset-myakpnoz-c7ojn0",
+      "name": "C13 顾明轩 人物图（无道具版）",
+      "type": "character",
+      "url": "../assets/images/sheets/C13-sheet-noprop.png",
+      "blobKey": "assets/myakpno4-49rsml",
+      "version": 1,
+      "isAnchor": false,
+      "history": [],
+      "createdAt": "2026-12-30T20:14:20.723Z",
+      "updatedAt": "2026-12-30T20:14:20.723Z"
+    },
+    {
+      "id": "asset-myakpoxc-2lmpgx",
+      "name": "C14 唐小满 人物图",
+      "type": "character",
+      "url": "../assets/images/sheets/C14-sheet.png",
+      "blobKey": "assets/myakpowo-amg3jx",
+      "version": 1,
+      "isAnchor": false,
+      "history": [],
+      "createdAt": "2026-12-30T20:14:22.320Z",
+      "updatedAt": "2026-12-30T20:14:22.320Z"
+    },
+    {
+      "id": "asset-myakppuc-r8dq24",
+      "name": "C18 灰隼行动员 人物图",
+      "type": "character",
+      "url": "../assets/images/sheets/C18-sheet.png",
+      "blobKey": "assets/myakpptd-j5zeyu",
+      "version": 1,
+      "isAnchor": false,
+      "history": [],
+      "createdAt": "2026-12-30T20:14:23.508Z",
+      "updatedAt": "2026-12-30T20:14:23.508Z"
+    },
+    {
+      "id": "asset-myakpqpo-h725w4",
+      "name": "S01 校门口 场景图",
+      "type": "scene",
+      "url": "../assets/images/sheets/S01-sheet.png",
+      "blobKey": "assets/myakpqoa-klrt5q",
+      "version": 1,
+      "isAnchor": false,
+      "history": [],
+      "createdAt": "2026-12-30T20:14:24.636Z",
+      "updatedAt": "2026-12-30T20:14:24.636Z"
+    },
+    {
+      "id": "asset-myakprma-5h1fss",
+      "name": "S02 实验楼前 场景图",
+      "type": "scene",
+      "url": "../assets/images/sheets/S02-sheet.png",
+      "blobKey": "assets/myakprle-8ljerb",
+      "version": 1,
+      "isAnchor": false,
+      "history": [],
+      "createdAt": "2026-12-30T20:14:25.810Z",
+      "updatedAt": "2026-12-30T20:14:25.810Z"
+    },
+    {
+      "id": "asset-myakpt1h-xx95tz",
+      "name": "S03 迎新广场 场景图",
+      "type": "scene",
+      "url": "../assets/images/sheets/S03-sheet.png",
+      "blobKey": "assets/myakpszp-tj948b",
+      "version": 1,
+      "isAnchor": false,
+      "history": [],
+      "createdAt": "2026-12-30T20:14:27.653Z",
+      "updatedAt": "2026-12-30T20:14:27.653Z"
+    },
+    {
+      "id": "asset-myakpug5-mbzf54",
+      "name": "S04 实验楼侧门 场景图",
+      "type": "scene",
+      "url": "../assets/images/sheets/S04-sheet.png",
+      "blobKey": "assets/myakpue6-ykpte4",
+      "version": 1,
+      "isAnchor": false,
+      "history": [],
+      "createdAt": "2026-12-30T20:14:29.477Z",
+      "updatedAt": "2026-12-30T20:14:29.477Z"
+    },
+    {
+      "id": "asset-myakpvqp-ldgon1",
+      "name": "S05 实验楼走廊 场景图",
+      "type": "scene",
+      "url": "../assets/images/sheets/S05-sheet.png",
+      "blobKey": "assets/myakpvos-pf3rdm",
+      "version": 1,
+      "isAnchor": false,
+      "history": [],
+      "createdAt": "2026-12-30T20:14:31.153Z",
+      "updatedAt": "2026-12-30T20:14:31.153Z"
+    },
+    {
+      "id": "asset-myakpx0b-u113ow",
+      "name": "S06 宿舍楼梯间 场景图",
+      "type": "scene",
+      "url": "../assets/images/sheets/S06-sheet.png",
+      "blobKey": "assets/myakpwyg-gsufs2",
+      "version": 1,
+      "isAnchor": false,
+      "history": [],
+      "createdAt": "2026-12-30T20:14:32.795Z",
+      "updatedAt": "2026-12-30T20:14:32.795Z"
+    },
+    {
+      "id": "asset-myakpy29-6twzk8",
+      "name": "P01 行李箱 道具图",
+      "type": "prop",
+      "url": "../assets/images/sheets/P01-sheet.png",
+      "blobKey": "assets/myakpy0i-ry6kv4",
+      "version": 1,
+      "isAnchor": false,
+      "history": [],
+      "createdAt": "2026-12-30T20:14:34.161Z",
+      "updatedAt": "2026-12-30T20:14:34.161Z"
+    },
+    {
+      "id": "asset-myakpyxo-ke11tn",
+      "name": "P02 手机 道具图",
+      "type": "prop",
+      "url": "../assets/images/sheets/P02-sheet.png",
+      "blobKey": "assets/myakpyvf-tctcq1",
+      "version": 1,
+      "isAnchor": false,
+      "history": [],
+      "createdAt": "2026-12-30T20:14:35.292Z",
+      "updatedAt": "2026-12-30T20:14:35.292Z"
+    },
+    {
+      "id": "asset-myakpzt2-m8foio",
+      "name": "P03 红玫瑰花束 道具图",
+      "type": "prop",
+      "url": "../assets/images/sheets/P03-sheet.png",
+      "blobKey": "assets/myakpzr9-q6r7c3",
+      "version": 1,
+      "isAnchor": false,
+      "history": [],
+      "createdAt": "2026-12-30T20:14:36.422Z",
+      "updatedAt": "2026-12-30T20:14:36.422Z"
+    },
+    {
+      "id": "asset-myakq0wr-lp59ub",
+      "name": "P04 文件夹 道具图",
+      "type": "prop",
+      "url": "../assets/images/sheets/P04-sheet.png",
+      "blobKey": "assets/myakq0uv-pmbxcc",
+      "version": 1,
+      "isAnchor": false,
+      "history": [],
+      "createdAt": "2026-12-30T20:14:37.851Z",
+      "updatedAt": "2026-12-30T20:14:37.851Z"
+    },
+    {
+      "id": "asset-myakq2kf-r42qkz",
+      "name": "P05 迎新立牌 道具图",
+      "type": "prop",
+      "url": "../assets/images/sheets/P05-sheet.png",
+      "blobKey": "assets/myakq2ik-0uwmh6",
+      "version": 1,
+      "isAnchor": false,
+      "history": [],
+      "createdAt": "2026-12-30T20:14:39.999Z",
+      "updatedAt": "2026-12-30T20:14:39.999Z"
+    },
+    {
+      "id": "asset-myakq3fo-ftrgva",
+      "name": "P06 校园卡 道具图",
+      "type": "prop",
+      "url": "../assets/images/sheets/P06-sheet.png",
+      "blobKey": "assets/myakq3es-4589uf",
+      "version": 1,
+      "isAnchor": false,
+      "history": [],
+      "createdAt": "2026-12-30T20:14:41.124Z",
+      "updatedAt": "2026-12-30T20:14:41.124Z"
+    },
+    {
+      "id": "asset-myakq4xr-bwytrq",
+      "name": "P07 迎新物资箱 道具图",
+      "type": "prop",
+      "url": "../assets/images/sheets/P07-sheet.png",
+      "blobKey": "assets/myakq4vr-b1ndoc",
+      "version": 1,
+      "isAnchor": false,
+      "history": [],
+      "createdAt": "2026-12-30T20:14:43.071Z",
+      "updatedAt": "2026-12-30T20:14:43.071Z"
+    },
+    {
+      "id": "asset-myakq66q-niw3f9",
+      "name": "P08 迎新展架 道具图",
+      "type": "prop",
+      "url": "../assets/images/sheets/P08-sheet.png",
+      "blobKey": "assets/myakq64v-mgrnwp",
+      "version": 1,
+      "isAnchor": false,
+      "history": [],
+      "createdAt": "2026-12-30T20:14:44.690Z",
+      "updatedAt": "2026-12-30T20:14:44.690Z"
+    },
+    {
+      "id": "asset-myakq7aj-9yi84y",
+      "name": "P09 志愿者胸牌 道具图",
+      "type": "prop",
+      "url": "../assets/images/sheets/P09-sheet.png",
+      "blobKey": "assets/myakq78l-4qvpw9",
+      "version": 1,
+      "isAnchor": false,
+      "history": [],
+      "createdAt": "2026-12-30T20:14:46.123Z",
+      "updatedAt": "2026-12-30T20:14:46.123Z"
+    },
+    {
+      "id": "asset-myakq862-tj1fqm",
+      "name": "P10 黑色运动手表 道具图",
+      "type": "prop",
+      "url": "../assets/images/sheets/P10-sheet.png",
+      "blobKey": "assets/myakq84f-tf4xoa",
+      "version": 1,
+      "isAnchor": false,
+      "history": [],
+      "createdAt": "2026-12-30T20:14:47.258Z",
+      "updatedAt": "2026-12-30T20:14:47.258Z"
+    },
+    {
+      "id": "asset-myakq91e-fg7xse",
+      "name": "P11 签到电脑 道具图",
+      "type": "prop",
+      "url": "../assets/images/sheets/P11-sheet.png",
+      "blobKey": "assets/myakq8zh-bcq98g",
+      "version": 1,
+      "isAnchor": false,
+      "history": [],
+      "createdAt": "2026-12-30T20:14:48.386Z",
+      "updatedAt": "2026-12-30T20:14:48.386Z"
+    }
+  ],
+  "viewport": {
+    "zoom": 0.7892700835191195,
+    "x": -729.4960678161815,
+    "y": 293.7301431312992
+  }
+}
