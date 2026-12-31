@@ -733,7 +733,12 @@ async function load(){
     if(!r.ok)throw new Error("HTTP "+r.status);
     repoData=await r.json();
   }catch(e){repoData=null;}
-  if(local&&local.data&&Array.isArray(local.data.nodes)){
+  const repoNewer=repoData&&repoData.updatedAt&&(!local||!local.savedAt||repoData.updatedAt>local.savedAt);
+  if(repoNewer){
+    data=JSON.parse(JSON.stringify(repoData));
+    try{localStorage.setItem(LS_DATA,JSON.stringify({savedAt:repoData.updatedAt,data}));}catch(e){}
+    setStatus("已加载仓库最新版 data.json（"+repoData.updatedAt+"）");
+  }else if(local&&local.data&&Array.isArray(local.data.nodes)){
     data=local.data;
     const differs=repoData&&JSON.stringify(repoData)!==JSON.stringify(data);
     setStatus(differs?"已加载本地版（与仓库版不同，未提交的修改在这里；设置里可恢复仓库版）"
