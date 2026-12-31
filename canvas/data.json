@@ -57,7 +57,7 @@
       "typeLabel": "人物图",
       "title": "王天 · C01",
       "color": "#4fb3a9",
-      "status": "草稿",
+      "status": "通过",
       "x": 420,
       "y": 40,
       "imageUrl": "",
@@ -80,17 +80,24 @@
         {
           "id": "f10",
           "name": "一致性锚点",
-          "value": "核心8人白底锚点已由Delgado于2026-12-30确认通过；参考本节点锚点图保同一张脸/同集服装"
+          "value": "01面部+02全身Delgado 2026-12-31 19:26-19:31逐批确认通过；双参考分工：头肩锁脸、全身锁服装身材，关键帧/视频双参考，全身脸漂移不作废。图片待浏览器上传补推。"
         }
       ],
       "candidates": [],
       "approvedCandidateId": null,
       "assetRefs": [
         {
-          "id": "ref-myakpf0j-9kbqu2",
-          "assetId": "asset-myakpf0j-0mqtgh",
-          "role": "人物锚点",
+          "id": "ref-c01-face",
+          "assetId": "asset-c01-face-anchor",
+          "role": "面部主锚",
           "priority": 0,
+          "assetVersion": 1
+        },
+        {
+          "id": "ref-c01-full",
+          "assetId": "asset-c01-full",
+          "role": "服装身材锚点",
+          "priority": 1,
           "assetVersion": 1
         }
       ],
@@ -166,7 +173,7 @@
       "typeLabel": "人物图",
       "title": "陈默 · C03",
       "color": "#4fb3a9",
-      "status": "草稿",
+      "status": "通过",
       "x": 420,
       "y": 720,
       "imageUrl": "",
@@ -189,17 +196,24 @@
         {
           "id": "f18",
           "name": "一致性锚点",
-          "value": "核心8人白底锚点已确认通过；参考本节点锚点图保同一张脸"
+          "value": "01面部+02全身Delgado 2026-12-31 19:26-19:31逐批确认通过；双参考分工：头肩锁脸、全身锁服装身材，关键帧/视频双参考，全身脸漂移不作废。图片待浏览器上传补推。"
         }
       ],
       "candidates": [],
       "approvedCandidateId": null,
       "assetRefs": [
         {
-          "id": "ref-myakph9s-vl04rs",
-          "assetId": "asset-myakph9s-ml8t2j",
-          "role": "人物锚点",
+          "id": "ref-c03-face",
+          "assetId": "asset-c03-face-anchor",
+          "role": "面部主锚",
           "priority": 0,
+          "assetVersion": 1
+        },
+        {
+          "id": "ref-c03-full",
+          "assetId": "asset-c03-full",
+          "role": "服装身材锚点",
+          "priority": 1,
           "assetVersion": 1
         }
       ],
@@ -212,7 +226,7 @@
       "typeLabel": "人物图",
       "title": "高翔 · C04",
       "color": "#4fb3a9",
-      "status": "草稿",
+      "status": "通过",
       "x": 420,
       "y": 1060,
       "imageUrl": "",
@@ -235,17 +249,24 @@
         {
           "id": "f22",
           "name": "一致性锚点",
-          "value": "核心8人白底锚点已确认通过；参考本节点锚点图保同一张脸"
+          "value": "01面部+02全身Delgado 2026-12-31 19:26-19:31逐批确认通过；双参考分工：头肩锁脸、全身锁服装身材，关键帧/视频双参考，全身脸漂移不作废。图片待浏览器上传补推。"
         }
       ],
       "candidates": [],
       "approvedCandidateId": null,
       "assetRefs": [
         {
-          "id": "ref-myakpi4b-rdykgz",
-          "assetId": "asset-myakpi4b-jfnpf9",
-          "role": "人物锚点",
+          "id": "ref-c04-face",
+          "assetId": "asset-c04-face-anchor",
+          "role": "面部主锚",
           "priority": 0,
+          "assetVersion": 1
+        },
+        {
+          "id": "ref-c04-full",
+          "assetId": "asset-c04-full",
+          "role": "服装身材锚点",
+          "priority": 1,
           "assetVersion": 1
         }
       ],
@@ -442,7 +463,7 @@
       "typeLabel": "人物图",
       "title": "顾明轩 · C13",
       "color": "#4fb3a9",
-      "status": "待QC",
+      "status": "通过",
       "x": 420,
       "y": 2760,
       "imageUrl": "",
@@ -465,17 +486,24 @@
         {
           "id": "f42",
           "name": "一致性锚点",
-          "value": "以本节点人物图为一致性参考，同集服装写死，逐段QC"
+          "value": "01面部+02全身Delgado 2026-12-31 19:26-19:31逐批确认通过；双参考分工：头肩锁脸、全身锁服装身材，关键帧/视频双参考，全身脸漂移不作废。图片待浏览器上传补推。"
         }
       ],
       "candidates": [],
       "approvedCandidateId": null,
       "assetRefs": [
         {
-          "id": "ref-myakpnoz-s62ect",
-          "assetId": "asset-myakpnoz-c7ojn0",
-          "role": "人物锚点",
+          "id": "ref-c13-face",
+          "assetId": "asset-c13-face-anchor",
+          "role": "面部主锚",
           "priority": 0,
+          "assetVersion": 1
+        },
+        {
+          "id": "ref-c13-full",
+          "assetId": "asset-c13-full",
+          "role": "服装身材锚点",
+          "priority": 1,
           "assetVersion": 1
         }
       ],
@@ -488,7 +516,7 @@
       "typeLabel": "人物图",
       "title": "唐小满 · C14",
       "color": "#4fb3a9",
-      "status": "待QC",
+      "status": "通过",
       "x": 420,
       "y": 3100,
       "imageUrl": "",
@@ -511,17 +539,24 @@
         {
           "id": "f46",
           "name": "一致性锚点",
-          "value": "以本节点人物图为一致性参考，同集服装写死，逐段QC"
+          "value": "01面部+02全身Delgado 2026-12-31 19:26-19:31逐批确认通过；双参考分工：头肩锁脸、全身锁服装身材，关键帧/视频双参考，全身脸漂移不作废。图片待浏览器上传补推。"
         }
       ],
       "candidates": [],
       "approvedCandidateId": null,
       "assetRefs": [
         {
-          "id": "ref-myakpoxc-m7hrii",
-          "assetId": "asset-myakpoxc-2lmpgx",
-          "role": "人物锚点",
+          "id": "ref-c14-face",
+          "assetId": "asset-c14-face-anchor",
+          "role": "面部主锚",
           "priority": 0,
+          "assetVersion": 1
+        },
+        {
+          "id": "ref-c14-full",
+          "assetId": "asset-c14-full",
+          "role": "服装身材锚点",
+          "priority": 1,
           "assetVersion": 1
         }
       ],
@@ -534,7 +569,7 @@
       "typeLabel": "人物图",
       "title": "灰隼行动员 · C18",
       "color": "#4fb3a9",
-      "status": "待QC",
+      "status": "通过",
       "x": 420,
       "y": 3440,
       "imageUrl": "",
@@ -557,17 +592,24 @@
         {
           "id": "f50",
           "name": "一致性锚点",
-          "value": "以本节点人物图为一致性参考，不给清晰正脸"
+          "value": "01面部+02全身Delgado 2026-12-31 19:26-19:31逐批确认通过；双参考分工：头肩锁脸、全身锁服装身材，关键帧/视频双参考，全身脸漂移不作废。图片待浏览器上传补推。"
         }
       ],
       "candidates": [],
       "approvedCandidateId": null,
       "assetRefs": [
         {
-          "id": "ref-myakppuc-f9nde1",
-          "assetId": "asset-myakppuc-r8dq24",
-          "role": "人物锚点",
+          "id": "ref-c18-face",
+          "assetId": "asset-c18-face-anchor",
+          "role": "面部主锚",
           "priority": 0,
+          "assetVersion": 1
+        },
+        {
+          "id": "ref-c18-full",
+          "assetId": "asset-c18-full",
+          "role": "服装身材锚点",
+          "priority": 1,
           "assetVersion": 1
         }
       ],
@@ -3173,6 +3215,150 @@
       "history": [],
       "createdAt": "2026-12-31T19:25:00+08:00",
       "updatedAt": "2026-12-31T19:25:00+08:00"
+    },
+    {
+      "id": "asset-c01-face-anchor",
+      "name": "C01 王天 面部主锚 01（已通过，待上传）",
+      "type": "character",
+      "url": "../assets/images/dingzhuang/C01-face-anchor.webp",
+      "blobKey": "assets/c01-face-anchor",
+      "version": 1,
+      "isAnchor": true,
+      "history": [],
+      "createdAt": "2026-12-31T19:31:00+08:00",
+      "updatedAt": "2026-12-31T19:31:00+08:00"
+    },
+    {
+      "id": "asset-c01-full",
+      "name": "C01 王天 全身 02（已通过，待上传）",
+      "type": "character",
+      "url": "../assets/images/dingzhuang/C01-full.webp",
+      "blobKey": "assets/c01-full",
+      "version": 1,
+      "isAnchor": true,
+      "history": [],
+      "createdAt": "2026-12-31T19:31:00+08:00",
+      "updatedAt": "2026-12-31T19:31:00+08:00"
+    },
+    {
+      "id": "asset-c03-face-anchor",
+      "name": "C03 陈默 面部主锚 01（已通过，待上传）",
+      "type": "character",
+      "url": "../assets/images/dingzhuang/C03-face-anchor.webp",
+      "blobKey": "assets/c03-face-anchor",
+      "version": 1,
+      "isAnchor": true,
+      "history": [],
+      "createdAt": "2026-12-31T19:31:00+08:00",
+      "updatedAt": "2026-12-31T19:31:00+08:00"
+    },
+    {
+      "id": "asset-c03-full",
+      "name": "C03 陈默 全身 02（已通过，待上传）",
+      "type": "character",
+      "url": "../assets/images/dingzhuang/C03-full.webp",
+      "blobKey": "assets/c03-full",
+      "version": 1,
+      "isAnchor": true,
+      "history": [],
+      "createdAt": "2026-12-31T19:31:00+08:00",
+      "updatedAt": "2026-12-31T19:31:00+08:00"
+    },
+    {
+      "id": "asset-c04-face-anchor",
+      "name": "C04 高翔 面部主锚 01（已通过，待上传）",
+      "type": "character",
+      "url": "../assets/images/dingzhuang/C04-face-anchor.webp",
+      "blobKey": "assets/c04-face-anchor",
+      "version": 1,
+      "isAnchor": true,
+      "history": [],
+      "createdAt": "2026-12-31T19:31:00+08:00",
+      "updatedAt": "2026-12-31T19:31:00+08:00"
+    },
+    {
+      "id": "asset-c04-full",
+      "name": "C04 高翔 全身 02（已通过，待上传）",
+      "type": "character",
+      "url": "../assets/images/dingzhuang/C04-full.webp",
+      "blobKey": "assets/c04-full",
+      "version": 1,
+      "isAnchor": true,
+      "history": [],
+      "createdAt": "2026-12-31T19:31:00+08:00",
+      "updatedAt": "2026-12-31T19:31:00+08:00"
+    },
+    {
+      "id": "asset-c13-face-anchor",
+      "name": "C13 顾明轩 面部主锚 01（已通过，待上传）",
+      "type": "character",
+      "url": "../assets/images/dingzhuang/C13-face-anchor.webp",
+      "blobKey": "assets/c13-face-anchor",
+      "version": 1,
+      "isAnchor": true,
+      "history": [],
+      "createdAt": "2026-12-31T19:31:00+08:00",
+      "updatedAt": "2026-12-31T19:31:00+08:00"
+    },
+    {
+      "id": "asset-c13-full",
+      "name": "C13 顾明轩 全身 02（已通过，待上传）",
+      "type": "character",
+      "url": "../assets/images/dingzhuang/C13-full.webp",
+      "blobKey": "assets/c13-full",
+      "version": 1,
+      "isAnchor": true,
+      "history": [],
+      "createdAt": "2026-12-31T19:31:00+08:00",
+      "updatedAt": "2026-12-31T19:31:00+08:00"
+    },
+    {
+      "id": "asset-c14-face-anchor",
+      "name": "C14 唐小满 面部主锚 01（已通过，待上传）",
+      "type": "character",
+      "url": "../assets/images/dingzhuang/C14-face-anchor.webp",
+      "blobKey": "assets/c14-face-anchor",
+      "version": 1,
+      "isAnchor": true,
+      "history": [],
+      "createdAt": "2026-12-31T19:31:00+08:00",
+      "updatedAt": "2026-12-31T19:31:00+08:00"
+    },
+    {
+      "id": "asset-c14-full",
+      "name": "C14 唐小满 全身 02（已通过，待上传）",
+      "type": "character",
+      "url": "../assets/images/dingzhuang/C14-full.webp",
+      "blobKey": "assets/c14-full",
+      "version": 1,
+      "isAnchor": true,
+      "history": [],
+      "createdAt": "2026-12-31T19:31:00+08:00",
+      "updatedAt": "2026-12-31T19:31:00+08:00"
+    },
+    {
+      "id": "asset-c18-face-anchor",
+      "name": "C18 灰隼行动员 面部主锚 01（已通过，待上传）",
+      "type": "character",
+      "url": "../assets/images/dingzhuang/C18-face-anchor.webp",
+      "blobKey": "assets/c18-face-anchor",
+      "version": 1,
+      "isAnchor": true,
+      "history": [],
+      "createdAt": "2026-12-31T19:31:00+08:00",
+      "updatedAt": "2026-12-31T19:31:00+08:00"
+    },
+    {
+      "id": "asset-c18-full",
+      "name": "C18 灰隼行动员 全身 02（已通过，待上传）",
+      "type": "character",
+      "url": "../assets/images/dingzhuang/C18-full.webp",
+      "blobKey": "assets/c18-full",
+      "version": 1,
+      "isAnchor": true,
+      "history": [],
+      "createdAt": "2026-12-31T19:31:00+08:00",
+      "updatedAt": "2026-12-31T19:31:00+08:00"
     }
   ],
   "viewport": {
