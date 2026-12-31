@@ -101,7 +101,7 @@
       "id": "char-qinlinxi",
       "kind": "character",
       "typeLabel": "人物图",
-      "title": "秦林溪 · C02",
+      "title": "秦林溪 · C02 · 大学时期",
       "color": "#4fb3a9",
       "status": "草稿",
       "x": 420,
@@ -116,17 +116,27 @@
         {
           "id": "f12",
           "name": "身份",
-          "value": "女主，19岁，X化合物研发参与者，清冷高傲低情商"
+          "value": "女主，19岁大学时期，X化合物研发参与者，清冷高傲低情商"
         },
         {
           "id": "f13",
           "name": "定妆要点",
-          "value": "中分长直发清冷瘦脸；E01米白衬衫浅灰开衫抱文件夹；整体清冷无表情，前期禁止甜笑/讨好式表情"
+          "value": "大学时期全身照（v2.3校园运动风）：象牙白短款休闲夹克、墨灰针织内搭、炭灰高腰直筒运动长裤、灰白复古跑鞋；马尾+层次刘海覆盖约2/3额头，清冷御姐无表情，前期禁止甜笑"
         },
         {
           "id": "f14",
           "name": "一致性锚点",
           "value": "核心8人白底锚点已由Delgado于2026-12-30确认通过；参考本节点锚点图保同一张脸/同集服装"
+        },
+        {
+          "id": "f-c02-period",
+          "name": "时期划分",
+          "value": "C02分大学时期与CEO时期两个时期，全身照分两个版本：大学时期全身照（本节点，v2.3）与CEO时期全身照（独立节点 char-qinlinxi-ceo，待Dot提示词/Delgado确认）"
+        },
+        {
+          "id": "f-c02-full-uni",
+          "name": "大学时期全身照",
+          "value": "9:16正面全身，v2.3造型见定妆要点；状态待QC/待Delgado验收"
         }
       ],
       "candidates": [],
@@ -2185,6 +2195,57 @@
       "assetRefs": [],
       "excludedInherited": [],
       "approvedWithAnchors": null
+    },
+    {
+      "id": "char-qinlinxi-ceo",
+      "kind": "character",
+      "typeLabel": "人物图",
+      "title": "秦林溪 · C02 · CEO时期",
+      "color": "#4fb3a9",
+      "status": "草稿",
+      "x": 420,
+      "y": 640,
+      "imageUrl": "",
+      "fields": [
+        {
+          "id": "f-ceo1",
+          "name": "人物ID/名",
+          "value": "C02 秦林溪（CEO时期）"
+        },
+        {
+          "id": "f-ceo2",
+          "name": "身份",
+          "value": "女主CEO时期（大四毕业后接手家族生物公司），与大学时期同一张脸、同一人物"
+        },
+        {
+          "id": "f-ceo3",
+          "name": "CEO时期全身照",
+          "value": "9:16正面全身，独立版本；造型待Dot提示词/Delgado确认，成熟干练方向待定，不编造具体服装细节"
+        },
+        {
+          "id": "f-ceo4",
+          "name": "状态",
+          "value": "草稿/待QC：提示词待Dot补全，图片待生成，未验收前不作视频参考"
+        },
+        {
+          "id": "f-ceo5",
+          "name": "时期划分",
+          "value": "大学时期全身照见节点 char-qinlinxi；两时期全身照不得混用"
+        }
+      ],
+      "candidates": [],
+      "approvedCandidateId": null,
+      "assetRefs": [
+        {
+          "id": "ref-c02-ceo",
+          "assetId": "asset-c02-ceo-full",
+          "role": "人物锚点",
+          "priority": 0,
+          "assetVersion": 1
+        }
+      ],
+      "excludedInherited": [],
+      "approvedWithAnchors": null
     }
   ],
   "edges": [
@@ -2717,6 +2778,11 @@
       "id": "e106",
       "from": "key-12",
       "to": "video-e01"
+    },
+    {
+      "id": "edge-c02-periods",
+      "from": "char-qinlinxi",
+      "to": "char-qinlinxi-ceo"
     }
   ],
   "templates": [],
@@ -3057,6 +3123,18 @@
       "history": [],
       "createdAt": "2026-12-30T20:14:48.386Z",
       "updatedAt": "2026-12-30T20:14:48.386Z"
+    },
+    {
+      "id": "asset-c02-ceo-full",
+      "name": "C02 秦林溪 CEO时期全身照（待生成）",
+      "type": "character",
+      "url": "../assets/images/dingzhuang/C02-CEO时期全身照-待生成.webp",
+      "blobKey": "assets/c02-ceo-pending",
+      "version": 1,
+      "isAnchor": false,
+      "history": [],
+      "createdAt": "2026-12-31T17:42:00+08:00",
+      "updatedAt": "2026-12-31T17:42:00+08:00"
     }
   ],
   "viewport": {
