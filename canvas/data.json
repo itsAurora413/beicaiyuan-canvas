@@ -1175,10 +1175,10 @@
       "typeLabel": "关键帧",
       "title": "E01-01 · 校门口",
       "color": "#c95d7a",
-      "status": "待QC",
+      "status": "通过",
       "x": 1560,
       "y": 40,
-      "imageUrl": "",
+      "imageUrl": "../assets/keyframes/E01-01-K01.webp",
       "fields": [
         {
           "id": "f98",
@@ -1223,7 +1223,7 @@
         {
           "id": "f106",
           "name": "状态说明",
-          "value": "该段视频已生成入119.5秒预览版；画布候选未审，待审片通过后才可作视频参考。"
+          "value": "K01主图已通过Delgado逐镜验收（2026-12-31）；连续补帧K02+未生成。图片待上传至 assets/keyframes/。"
         },
         {
           "id": "f107",
@@ -1231,8 +1231,15 @@
           "value": "道具不挡脸；头部不裁切；视线匹配；王天双眉浓黑、眉尾疤不成白斑；秦林溪冷脸无甜笑。"
         }
       ],
-      "candidates": [],
-      "approvedCandidateId": null,
+      "candidates": [
+        {
+          "id": "cand-e01-01-k01",
+          "url": "../assets/keyframes/E01-01-K01.webp",
+          "note": "K01主图，Delgado 2026-12-31逐镜通过（待上传图片二进制）",
+          "status": "通过"
+        }
+      ],
+      "approvedCandidateId": "cand-e01-01-k01",
       "assetRefs": [
         {
           "id": "ref-myakqa95-c477pg",
@@ -1258,10 +1265,10 @@
       "typeLabel": "关键帧",
       "title": "E01-02 · 实验楼前",
       "color": "#c95d7a",
-      "status": "待QC",
+      "status": "通过",
       "x": 1560,
       "y": 380,
-      "imageUrl": "",
+      "imageUrl": "../assets/keyframes/E01-02-K01.webp",
       "fields": [
         {
           "id": "f108",
@@ -1306,7 +1313,7 @@
         {
           "id": "f116",
           "name": "状态说明",
-          "value": "该段视频已生成入预览版；画布候选未审。"
+          "value": "K01主图已通过Delgado逐镜验收（2026-12-31）；连续补帧K02+未生成。图片待上传至 assets/keyframes/。"
         },
         {
           "id": "f117",
@@ -1314,8 +1321,15 @@
           "value": "道具不挡脸；头部不裁切；秦林溪冷脸无甜笑；围堵者贴近秦林溪。"
         }
       ],
-      "candidates": [],
-      "approvedCandidateId": null,
+      "candidates": [
+        {
+          "id": "cand-e01-02-k01",
+          "url": "../assets/keyframes/E01-02-K01.webp",
+          "note": "K01主图，Delgado 2026-12-31逐镜通过（待上传图片二进制）",
+          "status": "通过"
+        }
+      ],
+      "approvedCandidateId": "cand-e01-02-k01",
       "assetRefs": [
         {
           "id": "ref-myakqclw-taiwas",
@@ -1341,10 +1355,10 @@
       "typeLabel": "关键帧",
       "title": "E01-03 · 实验楼前",
       "color": "#c95d7a",
-      "status": "待QC",
+      "status": "通过",
       "x": 1560,
       "y": 720,
-      "imageUrl": "",
+      "imageUrl": "../assets/keyframes/E01-03-K01.webp",
       "fields": [
         {
           "id": "f118",
@@ -1389,7 +1403,7 @@
         {
           "id": "f126",
           "name": "状态说明",
-          "value": "该段视频已生成入预览版；画布候选未审。"
+          "value": "K01主图已通过Delgado逐镜验收（2026-12-31）；连续补帧K02+未生成。图片待上传至 assets/keyframes/。"
         },
         {
           "id": "f127",
@@ -1397,8 +1411,15 @@
           "value": "立牌倾倒到扶正过程可辨；道具不挡脸；秦冷脸。"
         }
       ],
-      "candidates": [],
-      "approvedCandidateId": null,
+      "candidates": [
+        {
+          "id": "cand-e01-03-k01",
+          "url": "../assets/keyframes/E01-03-K01.webp",
+          "note": "K01主图，Delgado 2026-12-31逐镜通过（待上传图片二进制）",
+          "status": "通过"
+        }
+      ],
+      "approvedCandidateId": "cand-e01-03-k01",
       "assetRefs": [
         {
           "id": "ref-myakqevd-62slrk",
@@ -1438,10 +1459,10 @@
       "typeLabel": "关键帧",
       "title": "E01-04 · 实验楼前",
       "color": "#c95d7a",
-      "status": "待QC",
+      "status": "通过",
       "x": 1560,
       "y": 1060,
-      "imageUrl": "",
+      "imageUrl": "../assets/keyframes/E01-04-K01.webp",
       "fields": [
         {
           "id": "f128",
@@ -1486,7 +1507,7 @@
         {
           "id": "f136",
           "name": "状态说明",
-          "value": "该段视频已生成入预览版；画布候选未审。"
+          "value": "K01主图已通过Delgado逐镜验收（2026-12-31）；连续补帧K02+未生成。图片待上传至 assets/keyframes/。"
         },
         {
           "id": "f137",
@@ -1494,8 +1515,15 @@
           "value": "视线互锁；手机低持不挡脸；秦冷脸。"
         }
       ],
-      "candidates": [],
-      "approvedCandidateId": null,
+      "candidates": [
+        {
+          "id": "cand-e01-04-k01",
+          "url": "../assets/keyframes/E01-04-K01.webp",
+          "note": "K01主图，Delgado 2026-12-31逐镜通过（待上传图片二进制）",
+          "status": "通过"
+        }
+      ],
+      "approvedCandidateId": "cand-e01-04-k01",
       "assetRefs": [
         {
           "id": "ref-myakqitt-1v68f1",
@@ -1528,10 +1556,10 @@
       "typeLabel": "关键帧",
       "title": "E01-05 · 实验楼前",
       "color": "#c95d7a",
-      "status": "待QC",
+      "status": "通过",
       "x": 1560,
       "y": 1400,
-      "imageUrl": "",
+      "imageUrl": "../assets/keyframes/E01-05-K01.webp",
       "fields": [
         {
           "id": "f138",
@@ -1576,7 +1604,7 @@
         {
           "id": "f146",
           "name": "状态说明",
-          "value": "该段视频已生成入预览版；画布候选未审。"
+          "value": "K01主图已通过Delgado逐镜验收（2026-12-31）；连续补帧K02+未生成。图片待上传至 assets/keyframes/。"
         },
         {
           "id": "f147",
@@ -1584,8 +1612,15 @@
           "value": "道具不挡脸；头部不裁切；站位清晰。"
         }
       ],
-      "candidates": [],
-      "approvedCandidateId": null,
+      "candidates": [
+        {
+          "id": "cand-e01-05-k01",
+          "url": "../assets/keyframes/E01-05-K01.webp",
+          "note": "K01主图，Delgado 2026-12-31逐镜通过（待上传图片二进制）",
+          "status": "通过"
+        }
+      ],
+      "approvedCandidateId": "cand-e01-05-k01",
       "assetRefs": [
         {
           "id": "ref-myakql6z-ra6efv",
@@ -1611,10 +1646,10 @@
       "typeLabel": "关键帧",
       "title": "E01-06 · 迎新广场",
       "color": "#c95d7a",
-      "status": "待QC",
+      "status": "通过",
       "x": 1560,
       "y": 1740,
-      "imageUrl": "",
+      "imageUrl": "../assets/keyframes/E01-06-K01.webp",
       "fields": [
         {
           "id": "f148",
@@ -1659,7 +1694,7 @@
         {
           "id": "f156",
           "name": "状态说明",
-          "value": "该段视频已生成入预览版；画布候选未审。"
+          "value": "K01主图已通过Delgado逐镜验收（2026-12-31）；连续补帧K02+未生成。图片待上传至 assets/keyframes/。"
         },
         {
           "id": "f157",
@@ -1667,8 +1702,15 @@
           "value": "卡低持纯空白不挡脸；陈默低头打字；眉毛浓黑无白斑。"
         }
       ],
-      "candidates": [],
-      "approvedCandidateId": null,
+      "candidates": [
+        {
+          "id": "cand-e01-06-k01",
+          "url": "../assets/keyframes/E01-06-K01.webp",
+          "note": "K01主图，Delgado 2026-12-31逐镜通过（待上传图片二进制）",
+          "status": "通过"
+        }
+      ],
+      "approvedCandidateId": "cand-e01-06-k01",
       "assetRefs": [
         {
           "id": "ref-myakqneo-uwpo76",
@@ -1701,10 +1743,10 @@
       "typeLabel": "关键帧",
       "title": "E01-07 · 迎新广场",
       "color": "#c95d7a",
-      "status": "待QC",
+      "status": "通过",
       "x": 1560,
       "y": 2080,
-      "imageUrl": "",
+      "imageUrl": "../assets/keyframes/E01-07-K01.webp",
       "fields": [
         {
           "id": "f158",
@@ -1749,7 +1791,7 @@
         {
           "id": "f166",
           "name": "状态说明",
-          "value": "该段视频已生成入预览版；画布候选未审。"
+          "value": "K01主图已通过Delgado逐镜验收（2026-12-31）；连续补帧K02+未生成。图片待上传至 assets/keyframes/。"
         },
         {
           "id": "f167",
@@ -1757,8 +1799,15 @@
           "value": "高翔与王天区分度；道具不挡脸。"
         }
       ],
-      "candidates": [],
-      "approvedCandidateId": null,
+      "candidates": [
+        {
+          "id": "cand-e01-07-k01",
+          "url": "../assets/keyframes/E01-07-K01.webp",
+          "note": "K01主图，Delgado 2026-12-31逐镜通过（待上传图片二进制）",
+          "status": "通过"
+        }
+      ],
+      "approvedCandidateId": "cand-e01-07-k01",
       "assetRefs": [
         {
           "id": "ref-myakqpmo-uzcw60",
@@ -1791,10 +1840,10 @@
       "typeLabel": "关键帧",
       "title": "E01-08 · 实验楼侧门",
       "color": "#c95d7a",
-      "status": "待QC",
+      "status": "通过",
       "x": 1560,
       "y": 2420,
-      "imageUrl": "",
+      "imageUrl": "../assets/keyframes/E01-08-K01.webp",
       "fields": [
         {
           "id": "f168",
@@ -1839,7 +1888,7 @@
         {
           "id": "f176",
           "name": "状态说明",
-          "value": "该段视频已生成入预览版；画布候选未审。"
+          "value": "K01主图已通过Delgado逐镜验收（2026-12-31）；连续补帧K02+未生成。图片待上传至 assets/keyframes/。"
         },
         {
           "id": "f177",
@@ -1847,8 +1896,15 @@
           "value": "灰隼不给清晰正脸；秦冷脸；道具不挡脸。"
         }
       ],
-      "candidates": [],
-      "approvedCandidateId": null,
+      "candidates": [
+        {
+          "id": "cand-e01-08-k01",
+          "url": "../assets/keyframes/E01-08-K01.webp",
+          "note": "K01主图，Delgado 2026-12-31逐镜通过（待上传图片二进制）",
+          "status": "通过"
+        }
+      ],
+      "approvedCandidateId": "cand-e01-08-k01",
       "assetRefs": [
         {
           "id": "ref-myakqs2v-obhnvs",
@@ -1895,10 +1951,10 @@
       "typeLabel": "关键帧",
       "title": "E01-09 · 实验楼走廊",
       "color": "#c95d7a",
-      "status": "待QC",
+      "status": "通过",
       "x": 1560,
       "y": 2760,
-      "imageUrl": "",
+      "imageUrl": "../assets/keyframes/E01-09-K01.webp",
       "fields": [
         {
           "id": "f178",
@@ -1943,7 +1999,7 @@
         {
           "id": "f186",
           "name": "状态说明",
-          "value": "该段视频已生成入预览版；画布候选未审。"
+          "value": "K01主图已通过Delgado逐镜验收（2026-12-31）；连续补帧K02+未生成。图片待上传至 assets/keyframes/。"
         },
         {
           "id": "f187",
@@ -1951,8 +2007,15 @@
           "value": "秦全程冷脸抱文件夹无甜笑；头部不裁切。"
         }
       ],
-      "candidates": [],
-      "approvedCandidateId": null,
+      "candidates": [
+        {
+          "id": "cand-e01-09-k01",
+          "url": "../assets/keyframes/E01-09-K01.webp",
+          "note": "K01主图，Delgado 2026-12-31逐镜通过（待上传图片二进制）",
+          "status": "通过"
+        }
+      ],
+      "approvedCandidateId": "cand-e01-09-k01",
       "assetRefs": [
         {
           "id": "ref-myakqy8k-psuf6z",
@@ -1971,10 +2034,10 @@
       "typeLabel": "关键帧",
       "title": "E01-10 · 实验楼前",
       "color": "#c95d7a",
-      "status": "待QC",
+      "status": "通过",
       "x": 1560,
       "y": 3100,
-      "imageUrl": "",
+      "imageUrl": "../assets/keyframes/E01-10-K01.webp",
       "fields": [
         {
           "id": "f188",
@@ -2019,7 +2082,7 @@
         {
           "id": "f196",
           "name": "状态说明",
-          "value": "该段视频已生成入预览版；画布候选未审。"
+          "value": "K01主图已通过Delgado逐镜验收（2026-12-31）；连续补帧K02+未生成。图片待上传至 assets/keyframes/。"
         },
         {
           "id": "f197",
@@ -2027,8 +2090,15 @@
           "value": "道具不挡脸；视线匹配；眉毛浓黑。"
         }
       ],
-      "candidates": [],
-      "approvedCandidateId": null,
+      "candidates": [
+        {
+          "id": "cand-e01-10-k01",
+          "url": "../assets/keyframes/E01-10-K01.webp",
+          "note": "K01主图，Delgado 2026-12-31逐镜通过（待上传图片二进制）",
+          "status": "通过"
+        }
+      ],
+      "approvedCandidateId": "cand-e01-10-k01",
       "assetRefs": [
         {
           "id": "ref-myakqzhg-fjf7kf",
@@ -2061,10 +2131,10 @@
       "typeLabel": "关键帧",
       "title": "E01-11 · 宿舍楼梯间",
       "color": "#c95d7a",
-      "status": "待QC",
+      "status": "通过",
       "x": 1560,
       "y": 3440,
-      "imageUrl": "",
+      "imageUrl": "../assets/keyframes/E01-11-K01.webp",
       "fields": [
         {
           "id": "f198",
@@ -2109,7 +2179,7 @@
         {
           "id": "f206",
           "name": "状态说明",
-          "value": "该段视频已生成入预览版；画布候选未审。频道声人物不出镜。"
+          "value": "K01主图已通过Delgado逐镜验收（2026-12-31）；连续补帧K02+未生成。图片待上传至 assets/keyframes/。"
         },
         {
           "id": "f207",
@@ -2117,8 +2187,15 @@
           "value": "频道声时王天闭嘴听；夜路灯半明半暗；头部不裁切。"
         }
       ],
-      "candidates": [],
-      "approvedCandidateId": null,
+      "candidates": [
+        {
+          "id": "cand-e01-11-k01",
+          "url": "../assets/keyframes/E01-11-K01.webp",
+          "note": "K01主图，Delgado 2026-12-31逐镜通过（待上传图片二进制）",
+          "status": "通过"
+        }
+      ],
+      "approvedCandidateId": "cand-e01-11-k01",
       "assetRefs": [
         {
           "id": "ref-myakr249-p5lxhg",
@@ -2137,10 +2214,10 @@
       "typeLabel": "关键帧",
       "title": "E01-12 · 宿舍楼梯间",
       "color": "#c95d7a",
-      "status": "待QC",
+      "status": "通过",
       "x": 1560,
       "y": 3780,
-      "imageUrl": "",
+      "imageUrl": "../assets/keyframes/E01-12-K01.webp",
       "fields": [
         {
           "id": "f208",
@@ -2185,7 +2262,7 @@
         {
           "id": "f216",
           "name": "状态说明",
-          "value": "该段视频已生成入预览版；画布候选未审。频道声人物不出镜。"
+          "value": "K01主图已通过Delgado逐镜验收（2026-12-31）；连续补帧K02+未生成。图片待上传至 assets/keyframes/。"
         },
         {
           "id": "f217",
@@ -2193,8 +2270,15 @@
           "value": "夜路灯半明半暗；视线锁定窗外；头部不裁切。"
         }
       ],
-      "candidates": [],
-      "approvedCandidateId": null,
+      "candidates": [
+        {
+          "id": "cand-e01-12-k01",
+          "url": "../assets/keyframes/E01-12-K01.webp",
+          "note": "K01主图，Delgado 2026-12-31逐镜通过（待上传图片二进制）",
+          "status": "通过"
+        }
+      ],
+      "approvedCandidateId": "cand-e01-12-k01",
       "assetRefs": [
         {
           "id": "ref-myakr30k-y92qn8",
@@ -2231,7 +2315,7 @@
         {
           "id": "f220",
           "name": "质量门状态",
-          "value": "画布内12张关键帧候选未审（0/12通过），未全部通过前不得用未通过预览图生成视频；现有预览版待Delgado审片+Delgado盲听，未定版"
+          "value": "12/12主图K01通过（Delgado逐镜验收，2026-12-31）；连续补帧K02+未生成，视频提示词下一步。现有预览版待Delgado审片+盲听，未定版。"
         },
         {
           "id": "f221",
