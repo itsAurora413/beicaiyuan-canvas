@@ -733,7 +733,7 @@ async function load(){
     if(!r.ok)throw new Error("HTTP "+r.status);
     repoData=await r.json();
   }catch(e){repoData=null;}
-  const repoNewer=repoData&&repoData.updatedAt&&(!local||!local.savedAt||repoData.updatedAt>local.savedAt);
+  const repoNewer=repoData&&((repoData.dataVersion||0)>((local&&local.data&&local.data.dataVersion)||0)||(repoData.updatedAt&&(!local||!local.savedAt||repoData.updatedAt>local.savedAt)));
   if(repoNewer){
     data=JSON.parse(JSON.stringify(repoData));
     try{localStorage.setItem(LS_DATA,JSON.stringify({savedAt:repoData.updatedAt,data}));}catch(e){}
