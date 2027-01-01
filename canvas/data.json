@@ -1313,7 +1313,7 @@
         {
           "id": "f116",
           "name": "状态说明",
-          "value": "K01主图已通过（2026-12-31）；视频v1已生成待审片；v2-A单镜头纪实真人感对照候选已生成登记视频节点 ../assets/videos/E01-02-v2-A.mp4，待Delgado对比审片。"
+          "value": "K01主图已通过（2026-12-31）；K01-B真人纪实关键帧2027-01-01通过并登记；视频v1待审片，v2-A对照候选待对比审片。"
         },
         {
           "id": "f117",
@@ -1326,6 +1326,12 @@
           "id": "cand-e01-02-k01",
           "url": "../assets/keyframes/E01-02-K01.webp",
           "note": "K01主图，Delgado 2026-12-31逐镜通过（待上传图片二进制）",
+          "status": "通过"
+        },
+        {
+          "id": "cand-e01-02-k01b",
+          "url": "../assets/keyframes/E01-02-K01-B.webp",
+          "note": "K01-B真人纪实关键帧，Delgado 2027-01-01通过（唐小满表情修正版）",
           "status": "通过"
         }
       ],
@@ -2972,6 +2978,18 @@
   "promptTemplate": "【{{promptTitle}}】 {{projectName}} {{episode}} · {{nodeTitle}}{{#style}}\n画风定版：真人实拍电影质感，像用电影机拍摄出来的一样，真人实拍，不是动画/CG感。单集约2分钟，每段8–12秒、10–14段拼接；一致性靠同一定妆参考图、同集服装/光线/场景写死、尾帧接首帧、配音独立生成、逐段QC不过只重生成该段。{{/style}}\n\n■ 本节点（{{nodeType}}）{{#ownFields}}\n{{ownFields}}{{/ownFields}}{{#ownApproved}}\n- 已通过候选（{{ownApprovedVersion}}，生成时以此版为准）：{{ownApprovedUrl}}{{/ownApproved}}{{#characters}}\n\n■ 人物锚点（上游人物图）{{#items}}\n【{{title}}】{{#fields}}\n{{fields}}{{/fields}}{{#approved}}\n- 已通过候选（{{approvedVersion}}，生成时参考此版）：{{approvedUrl}}{{/approved}}{{#needsApprovedNote}}\n- （尚无已通过候选，未通过的预览图不得作为生成参考）{{/needsApprovedNote}}{{/items}}{{/characters}}{{#scenes}}\n\n■ 场景（上游场景图）{{#items}}\n【{{title}}】{{#fields}}\n{{fields}}{{/fields}}{{#approved}}\n- 已通过候选（{{approvedVersion}}，生成时参考此版）：{{approvedUrl}}{{/approved}}{{#needsApprovedNote}}\n- （尚无已通过候选，未通过的预览图不得作为生成参考）{{/needsApprovedNote}}{{/items}}{{/scenes}}{{#voices}}\n\n■ 音色（上游音色）{{#items}}\n【{{title}}】{{#fields}}\n{{fields}}{{/fields}}{{#approved}}\n- 已通过候选（{{approvedVersion}}，生成时参考此版）：{{approvedUrl}}{{/approved}}{{#needsApprovedNote}}\n- （尚无已通过候选，未通过的预览图不得作为生成参考）{{/needsApprovedNote}}{{/items}}{{/voices}}{{#scripts}}\n\n■ 剧本（上游剧本）{{#items}}\n【{{title}}】{{#fields}}\n{{fields}}{{/fields}}{{#approved}}\n- 已通过候选（{{approvedVersion}}，生成时参考此版）：{{approvedUrl}}{{/approved}}{{#needsApprovedNote}}\n- （尚无已通过候选，未通过的预览图不得作为生成参考）{{/needsApprovedNote}}{{/items}}{{/scripts}}{{#keyframes}}\n\n■ 关键帧（上游）{{#items}}\n【{{title}}】{{#fields}}\n{{fields}}{{/fields}}{{#approved}}\n- 已通过候选（{{approvedVersion}}，生成时参考此版）：{{approvedUrl}}{{/approved}}{{#needsApprovedNote}}\n- （尚无已通过候选，未通过的预览图不得作为生成参考）{{/needsApprovedNote}}{{/items}}{{/keyframes}}{{#others}}\n\n■ 其他上游节点{{#items}}\n【{{type}} · {{title}}】{{#fields}}\n{{fields}}{{/fields}}{{/items}}{{/others}}{{#video}}\n\n■ 参考清单（质量门 {{gatePassed}}/{{gateTotal}} 已通过，只引用已通过版）{{#gatePassedList}}\n- {{type}}「{{title}}」{{#hasCandidate}}{{version}}：{{url}}{{/hasCandidate}}{{#noCandidate}}：已通过（无候选文件）{{/noCandidate}}{{/gatePassedList}}{{#gateMissingList}}\n- ✗ 未通过：「{{title}}」——未全部通过前不得生成视频，不得拿未通过预览图作参考。{{/gateMissingList}}{{#gateNoUpstream}}\n- （尚未连线任何前期节点，先把关键帧等连到本节点）{{/gateNoUpstream}}{{/video}}\n\n■ 硬规则{{#gazeRules}}\n- 逐切写死视线目标并做视线匹配：对秦林溪说话锁定她的眼睛，禁止无理由直视/越过对方看镜头。\n- 道具（手机等）不挡脸，头部不裁切；开头交代站位，表白围堵者须贴近秦林溪。\n- 王天双眉浓黑完整，眉尾浅疤不得成白斑。{{/gazeRules}}{{#qinLinxiRule}}\n- 秦林溪前期清冷冷脸、无表情，禁止甜笑/讨好式表情；只有后期感受到王天真实意图后才对他露出微笑。{{/qinLinxiRule}}{{#dialogueRule}}\n- 台词避免连续两三字碎句堆叠，合并成自然完整句，带口语呼吸与人物语气；短句只用于有意的停顿/包袱/频道汇报等单点。{{/dialogueRule}}{{#voiceRule}}\n- 配音独立生成；先盲听纯音频核对声线，再看带字幕版核画面衔接。{{/voiceRule}}",
   "assets": [
     {
+      "id": "asset-e01-02-k01b",
+      "name": "E01-02 K01-B 真人纪实关键帧（已通过）",
+      "type": "keyframe",
+      "url": "../assets/keyframes/E01-02-K01-B.webp",
+      "blobKey": "assets/keyframe-e01-02-k01b",
+      "version": 1,
+      "isAnchor": true,
+      "history": [],
+      "createdAt": "2027-01-01T18:26:00+08:00",
+      "updatedAt": "2027-01-01T18:26:00+08:00"
+    },
+    {
       "id": "asset-video-e01-02-v2a",
       "name": "E01-02 v2-A 真人感对照视频",
       "type": "video",
@@ -3721,6 +3739,6 @@
     "x": -729.4960678161815,
     "y": 293.7301431312992
   },
-  "updatedAt": "2027-01-01T18:12:00+08:00",
-  "dataVersion": 2027010118
+  "updatedAt": "2027-01-01T18:26:00+08:00",
+  "dataVersion": 2027010119
 }
