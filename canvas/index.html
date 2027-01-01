@@ -153,6 +153,8 @@ function candStatus(c){
   if(["redraw","rejected","reject","重抽","不通过"].includes(s))return "redraw";
   return "pending";
 }
+function isVideoUrl(u){return /\.(mp4|webm|mov)(\?|$)/i.test(u||"");}
+function mediaHtml(url,alt){return isVideoUrl(url)?'<video src="'+esc(url)+'" controls playsinline preload="metadata" style="width:100%;border-radius:8px;background:#000"></video>':'<img src="'+esc(url)+'" alt="'+esc(alt||"")+'">';}
 function candUrl(c){return c.url||c.imageUrl||c.src||c.file||"";}
 function approvedCand(n){
   const cs=n.candidates||[];
@@ -542,7 +544,7 @@ function assetsHtml(){
   return "<h3 style='margin-top:0'>素材库（"+data.assets.length+"）</h3>"
     +"<p class='hint'>"+(n?"点「挂到选中节点」把素材引用到「"+esc(n.title)+"」。":"先选中一个节点，再把素材挂上去。")+"</p>"
     +'<div class="assetGrid">'
-    +data.assets.map(a=>'<div class="assetCard"><img src="'+esc(a.url)+'" alt="'+esc(a.name)+'">'
+    +data.assets.map(a=>'<div class="assetCard">'+mediaHtml(a.url,a.name)
       +'<div class="an">'+esc(a.name)+"</div>"
       +'<button data-mount="'+esc(a.id)+'" '+(n?"":"disabled")+">挂到选中节点</button></div>").join("")
     +"</div>";
@@ -573,7 +575,7 @@ function reviewHtml(){
     const st=candStatus(c),url=candUrl(c);
     const stTxt=st==="approved"?"✅ 已通过":st==="redraw"?"🔁 需重抽":"⏳ 待审";
     return '<div class="candCard">'
-      +(url?'<img src="'+esc(url)+'">':"")
+      +(url?mediaHtml(url,""):"")
       +'<div style="margin-top:6px;font-size:12.5px">'+esc(c.version||c.label||c.name||c.id)+" · "+stTxt+"</div>"
       +(url?'<div class="hint" style="word-break:break-all">'+esc(url)+"</div>":"")
       +'<div class="row">'
